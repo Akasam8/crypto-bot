@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-07T18:29:34Z",
-  "candle": "2026-11-07T17:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought AAVE (Moving average cross) at $131.17",
-  "opened": [
-   "29eead7032"
-  ],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-07T19:31:08Z",
   "candle": "2026-11-07T18:00:00Z",
   "mode": "PAPER",
@@ -6190,5 +6176,17 @@
   "skipped": [
    "INJ Moving average cross: already 4 open positions"
   ]
+ },
+ {
+  "time": "2026-11-28T19:22:00Z",
+  "candle": "2026-11-28T18:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 18:00 candle",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
