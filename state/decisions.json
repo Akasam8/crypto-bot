@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-07T15:56:14Z",
-  "candle": "2026-11-07T14:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold ZEC (time, -\u00a31.16)",
-  "opened": [],
-  "closed": [
-   "9366b02a89"
-  ],
-  "skipped": []
- },
- {
   "time": "2026-11-07T16:57:30Z",
   "candle": "2026-11-07T15:00:00Z",
   "mode": "PAPER",
@@ -6188,6 +6174,18 @@
   "opened": [
    "839b1c4a86"
   ],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-11-28T16:17:29Z",
+  "candle": "2026-11-28T15:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 15:00 candle",
+  "opened": [],
   "closed": [],
   "skipped": []
  }
