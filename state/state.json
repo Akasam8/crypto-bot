@@ -3,7 +3,7 @@
   "halt_reason": "",
   "last_daily_summary": "2026-11-29",
   "last_weekly_summary": "2026-11-23",
-  "last_run": "2026-11-29T16:29:27Z",
+  "last_run": "2026-11-29T16:52:14Z",
   "consecutive_errors": 0,
   "last_prices": {
     "BTC-USD": 59913.28,
@@ -16,22 +16,22 @@
     "QNT-USD": 140.32,
     "ADA-USD": 0.14505,
     "LINK-USD": 9.243,
-    "PUMP-USD": 0.002634,
+    "PUMP-USD": 0.002637,
     "UNI-USD": 4.702,
     "ENA-USD": 0.10044,
     "LTC-USD": 44.236,
-    "TAO-USD": 183.75,
+    "TAO-USD": 183.89,
     "VVV-USD": 25.9864,
     "XLM-USD": 0.123576,
     "DOGE-USD": 0.05788,
     "HBAR-USD": 0.05243,
-    "ONDO-USD": 0.28065,
+    "ONDO-USD": 0.28074,
     "AERO-USD": 0.37574,
     "AVAX-USD": 6.487,
     "INJ-USD": 6.161,
     "PEPE-USD": 3.49e-06,
-    "AAVE-USD": 91.97
+    "AAVE-USD": 92.04
   },
-  "gbp_per_usd": 0.763979,
+  "gbp_per_usd": 0.764006,
   "last_candle": "2026-11-29T15:00:00Z"
 }
