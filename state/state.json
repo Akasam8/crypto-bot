@@ -3,18 +3,18 @@
   "halt_reason": "",
   "last_daily_summary": "2026-11-29",
   "last_weekly_summary": "2026-11-23",
-  "last_run": "2026-11-29T21:28:05Z",
+  "last_run": "2026-11-29T21:58:44Z",
   "consecutive_errors": 0,
   "last_prices": {
     "BTC-USD": 60162.09,
     "ETH-USD": 1663.54,
-    "ZEC-USD": 743.82,
+    "ZEC-USD": 745.0,
     "XRP-USD": 0.9439,
     "SOL-USD": 71.88,
     "NEAR-USD": 2.9831,
     "SUI-USD": 0.6605,
     "QNT-USD": 138.03,
-    "ADA-USD": 0.14445,
+    "ADA-USD": 0.14434,
     "LINK-USD": 9.248,
     "PUMP-USD": 0.002667,
     "UNI-USD": 4.6892,
@@ -32,6 +32,6 @@
     "PEPE-USD": 3.5e-06,
     "AAVE-USD": 92.33
   },
-  "gbp_per_usd": 0.763873,
+  "gbp_per_usd": 0.7642,
   "last_candle": "2026-11-29T20:00:00Z"
 }
