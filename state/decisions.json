@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-08T14:57:05Z",
-  "candle": "2026-11-08T13:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: 1 signal(s) skipped (already holding QNT-USD)",
-  "opened": [],
-  "closed": [],
-  "skipped": [
-   "QNT Moving average cross: already holding QNT-USD"
-  ]
- },
- {
   "time": "2026-11-08T15:58:24Z",
   "candle": "2026-11-08T14:00:00Z",
   "mode": "PAPER",
@@ -6192,5 +6178,17 @@
   "skipped": [
    "DOGE Practice: Volume spike continuation: already 4 open positions"
   ]
+ },
+ {
+  "time": "2026-11-29T15:20:09Z",
+  "candle": "2026-11-29T14:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 14:00 candle",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
