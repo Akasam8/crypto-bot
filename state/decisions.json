@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-09T21:41:22Z",
-  "candle": "2026-11-09T20:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 20:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-09T22:42:45Z",
   "candle": "2026-11-09T21:00:00Z",
   "mode": "PAPER",
@@ -6183,5 +6171,19 @@
   "opened": [],
   "closed": [],
   "skipped": []
+ },
+ {
+  "time": "2026-11-30T22:03:21Z",
+  "candle": "2026-11-30T21:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: 1 signal(s) skipped (Volume spike continuation: already 4 open positions)",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "QNT Practice: Volume spike continuation: already 4 open positions"
+  ]
  }
 ]
