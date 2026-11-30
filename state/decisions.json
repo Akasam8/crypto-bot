@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-09T09:54:17Z",
-  "candle": "2026-11-09T08:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought ENA (Practice: Volume spike continuation) at $0.1501",
-  "opened": [
-   "3488165b03"
-  ],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-09T10:55:33Z",
   "candle": "2026-11-09T09:00:00Z",
   "mode": "PAPER",
@@ -6187,6 +6173,18 @@
   "coins_checked": 25,
   "setups": 5,
   "text": "No trade: none of the 5 setups fired on the 08:00 candle",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-11-30T10:16:08Z",
+  "candle": "2026-11-30T09:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 09:00 candle",
   "opened": [],
   "closed": [],
   "skipped": []
