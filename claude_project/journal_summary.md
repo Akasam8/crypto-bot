@@ -1,12 +1,12 @@
 # Journal summary
 
-Mode: PAPER. Closed trades: 28. Open: 4. Pot after closed trades: £85.60 (started £100).
+Mode: PAPER. Closed trades: 29. Open: 4. Pot after closed trades: £85.36 (started £100).
 
-Win rate 36%, total £-14.40, average -3.24% per trade after fees.
+Win rate 34%, total £-14.64, average -3.21% per trade after fees.
 
 | Setup | Trades | Win rate | Avg % | Total £ |
 |---|---|---|---|---|
-| Moving average cross | 5 | 20% | -6.85% | £-4.37 |
+| Moving average cross | 6 | 17% | -6.09% | £-4.62 |
 | Practice: Volume spike continuation | 23 | 39% | -2.46% | £-10.03 |
 
 ## Last 40 trades
@@ -38,10 +38,11 @@ Win rate 36%, total £-14.40, average -3.24% per trade after fees.
 | 12841e74d9 | PAPER  | BTC-USD  | Practice: Volume spike continuation | 2026-11-23T14:00:00Z |  63658.4      |      19.67 | 2026-11-24T14:00:00Z | time          |   -1.3688 |   -6.9588 | closed   |
 | 770663ed3d | PAPER  | ETH-USD  | Practice: Volume spike continuation | 2026-11-23T14:00:00Z |   1818.57     |      17.41 | 2026-11-24T14:00:00Z | time          |   -1.4473 |   -8.3131 | closed   |
 | 95a4ae70a8 | PAPER  | XRP-USD  | Practice: Volume spike continuation | 2026-11-23T14:00:00Z |      1.0067   |      18.7  | 2026-11-24T14:00:00Z | stop          |   -1.8088 |   -9.6725 | closed   |
-| 5e9599e0cc | PAPER  | TAO-USD  | Moving average cross                | 2026-11-24T03:00:00Z |    186.96     |      10.64 | nan                  | nan           |  nan      |  nan      | open     |
+| 5e9599e0cc | PAPER  | TAO-USD  | Moving average cross                | 2026-11-24T03:00:00Z |    186.96     |      10.64 | 2026-12-01T03:00:00Z | time          |   -0.2444 |   -2.2974 | closed   |
 | f2708b661e | PAPER  | LINK-USD | Moving average cross                | 2026-11-24T15:00:00Z |      8.906    |      10.55 | nan                  | nan           |  nan      |  nan      | open     |
 | a295731fc1 | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-11-25T18:00:00Z |    742.52     |      10.64 | 2026-11-26T18:00:00Z | time          |   -0.6817 |   -6.4065 | closed   |
 | a24d3c997c | PAPER  | NEAR-USD | Practice: Volume spike continuation | 2026-11-25T18:00:00Z |      2.884    |      12.18 | 2026-11-26T18:00:00Z | time          |    0.6204 |    5.094  | closed   |
 | 457b8ea424 | PAPER  | LTC-USD  | Moving average cross                | 2026-11-26T20:00:00Z |     43.613    |      10.59 | nan                  | nan           |  nan      |  nan      | open     |
 | cc0ec3b2e0 | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-11-27T03:00:00Z |    750.93     |      10.64 | 2026-11-28T03:00:00Z | time          |   -0.1742 |   -1.6376 | closed   |
 | 839b1c4a86 | PAPER  | UNI-USD  | Moving average cross                | 2026-11-28T15:00:00Z |      4.6774   |      10.54 | nan                  | nan           |  nan      |  nan      | open     |
+| 9c3b9b56ef | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-12-01T03:00:00Z |    861.33     |      11.37 | nan                  | nan           |  nan      |  nan      | open     |
