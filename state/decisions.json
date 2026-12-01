@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-11-10T15:37:17Z",
-  "candle": "2026-11-10T14:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold QNT (time, -\u00a30.82). Bought PEPE (Practice: Volume spike continuation) at $5.55e-06",
-  "opened": [
-   "009b4ef0c6"
-  ],
-  "closed": [
-   "ee3cbf8e05"
-  ],
-  "skipped": []
- },
- {
   "time": "2026-11-10T16:38:54Z",
   "candle": "2026-11-10T15:00:00Z",
   "mode": "PAPER",
@@ -6215,6 +6199,18 @@
   "closed": [
    "f2708b661e"
   ],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-01T16:29:36Z",
+  "candle": "2026-12-01T15:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 15:00 candle",
+  "opened": [],
+  "closed": [],
   "skipped": []
  }
 ]
