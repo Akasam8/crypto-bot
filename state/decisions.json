@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-11-11T08:32:09Z",
-  "candle": "2026-11-11T07:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold UNI (stop, -\u00a31.99). Bought AVAX (Moving average cross) at $8.58",
-  "opened": [
-   "a254b9cd92"
-  ],
-  "closed": [
-   "436d22aa75"
-  ],
-  "skipped": []
- },
- {
   "time": "2026-11-11T09:33:26Z",
   "candle": "2026-11-11T08:00:00Z",
   "mode": "PAPER",
@@ -6211,6 +6195,18 @@
   "coins_checked": 25,
   "setups": 5,
   "text": "No trade: none of the 5 setups fired on the 07:00 candle",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-02T09:24:38Z",
+  "candle": "2026-12-02T08:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 08:00 candle",
   "opened": [],
   "closed": [],
   "skipped": []
