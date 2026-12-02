@@ -1,13 +1,13 @@
 # Journal summary
 
-Mode: PAPER. Closed trades: 30. Open: 4. Pot after closed trades: £85.58 (started £100).
+Mode: PAPER. Closed trades: 31. Open: 3. Pot after closed trades: £84.73 (started £100).
 
-Win rate 37%, total £-14.42, average -3.03% per trade after fees.
+Win rate 35%, total £-15.27, average -3.18% per trade after fees.
 
 | Setup | Trades | Win rate | Avg % | Total £ |
 |---|---|---|---|---|
 | Moving average cross | 7 | 29% | -4.92% | £-4.39 |
-| Practice: Volume spike continuation | 23 | 39% | -2.46% | £-10.03 |
+| Practice: Volume spike continuation | 24 | 38% | -2.67% | £-10.88 |
 
 ## Last 40 trades
 
@@ -45,5 +45,5 @@ Win rate 37%, total £-14.42, average -3.03% per trade after fees.
 | 457b8ea424 | PAPER  | LTC-USD  | Moving average cross                | 2026-11-26T20:00:00Z |     43.613    |      10.59 | nan                  | nan           |  nan      |  nan      | open     |
 | cc0ec3b2e0 | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-11-27T03:00:00Z |    750.93     |      10.64 | 2026-11-28T03:00:00Z | time          |   -0.1742 |   -1.6376 | closed   |
 | 839b1c4a86 | PAPER  | UNI-USD  | Moving average cross                | 2026-11-28T15:00:00Z |      4.6774   |      10.54 | nan                  | nan           |  nan      |  nan      | open     |
-| 9c3b9b56ef | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-12-01T03:00:00Z |    861.33     |      11.37 | nan                  | nan           |  nan      |  nan      | open     |
+| 9c3b9b56ef | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-12-01T03:00:00Z |    861.33     |      11.37 | 2026-12-02T03:00:00Z | time          |   -0.8559 |   -7.5274 | closed   |
 | e3d77ea0b9 | PAPER  | ADA-USD  | Moving average cross                | 2026-12-01T15:00:00Z |      0.15014  |      10.56 | nan                  | nan           |  nan      |  nan      | open     |
