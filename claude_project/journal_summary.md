@@ -1,6 +1,6 @@
 # Journal summary
 
-Mode: PAPER. Closed trades: 31. Open: 3. Pot after closed trades: £84.73 (started £100).
+Mode: PAPER. Closed trades: 31. Open: 4. Pot after closed trades: £84.73 (started £100).
 
 Win rate 35%, total £-15.27, average -3.18% per trade after fees.
 
@@ -47,3 +47,4 @@ Win rate 35%, total £-15.27, average -3.18% per trade after fees.
 | 839b1c4a86 | PAPER  | UNI-USD  | Moving average cross                | 2026-11-28T15:00:00Z |      4.6774   |      10.54 | nan                  | nan           |  nan      |  nan      | open     |
 | 9c3b9b56ef | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-12-01T03:00:00Z |    861.33     |      11.37 | 2026-12-02T03:00:00Z | time          |   -0.8559 |   -7.5274 | closed   |
 | e3d77ea0b9 | PAPER  | ADA-USD  | Moving average cross                | 2026-12-01T15:00:00Z |      0.15014  |      10.56 | nan                  | nan           |  nan      |  nan      | open     |
+| 482ba6323a | PAPER  | AERO-USD | Practice: Volume spike continuation | 2026-12-02T14:00:00Z |      0.40485  |      18.7  | nan                  | nan           |  nan      |  nan      | open     |
