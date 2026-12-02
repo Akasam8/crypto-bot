@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-11-11T12:37:40Z",
-  "candle": "2026-11-11T11:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold PEPE (stop, -\u00a31.90)",
-  "opened": [],
-  "closed": [
-   "009b4ef0c6"
-  ],
-  "skipped": [
-   "NEAR Practice: Volume spike continuation: daily loss limit hit (\u00a3-5.17 today)"
-  ]
- },
- {
   "time": "2026-11-11T13:39:11Z",
   "candle": "2026-11-11T12:00:00Z",
   "mode": "PAPER",
@@ -6207,6 +6191,18 @@
   "coins_checked": 25,
   "setups": 5,
   "text": "No trade: none of the 5 setups fired on the 11:00 candle",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-02T13:30:19Z",
+  "candle": "2026-12-02T12:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 12:00 candle",
   "opened": [],
   "closed": [],
   "skipped": []
