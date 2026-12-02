@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-11T14:40:38Z",
-  "candle": "2026-11-11T13:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 13:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-11T15:42:01Z",
   "candle": "2026-11-11T14:00:00Z",
   "mode": "PAPER",
@@ -6206,6 +6194,18 @@
   "opened": [
    "482ba6323a"
   ],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-02T15:02:51Z",
+  "candle": "2026-12-02T14:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 14:00 candle",
+  "opened": [],
   "closed": [],
   "skipped": []
  }
