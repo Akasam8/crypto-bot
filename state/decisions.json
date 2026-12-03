@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-13T00:32:02Z",
-  "candle": "2026-11-12T23:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 23:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-13T01:33:38Z",
   "candle": "2026-11-13T00:00:00Z",
   "mode": "PAPER",
@@ -6263,5 +6251,19 @@
   "skipped": [
    "ZEC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-03T20:16:45Z",
+  "candle": "2026-12-03T19:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "Sold LTC (time, -\u00a31.12)",
+  "opened": [],
+  "closed": [
+   "457b8ea424"
+  ],
+  "skipped": []
  }
 ]

@@ -1,12 +1,12 @@
 # Journal summary
 
-Mode: PAPER. Closed trades: 32. Open: 3. Pot after closed trades: £83.05 (started £100).
+Mode: PAPER. Closed trades: 33. Open: 2. Pot after closed trades: £81.93 (started £100).
 
-Win rate 34%, total £-16.95, average -3.36% per trade after fees.
+Win rate 33%, total £-18.07, average -3.58% per trade after fees.
 
 | Setup | Trades | Win rate | Avg % | Total £ |
 |---|---|---|---|---|
-| Moving average cross | 7 | 29% | -4.92% | £-4.39 |
+| Moving average cross | 8 | 25% | -5.63% | £-5.51 |
 | Practice: Volume spike continuation | 25 | 36% | -2.92% | £-12.55 |
 
 ## Last 40 trades
@@ -42,7 +42,7 @@ Win rate 34%, total £-16.95, average -3.36% per trade after fees.
 | f2708b661e | PAPER  | LINK-USD | Moving average cross                | 2026-11-24T15:00:00Z |      8.906    |      10.55 | 2026-12-01T15:00:00Z | time          |    0.2241 |    2.1244 | closed   |
 | a295731fc1 | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-11-25T18:00:00Z |    742.52     |      10.64 | 2026-11-26T18:00:00Z | time          |   -0.6817 |   -6.4065 | closed   |
 | a24d3c997c | PAPER  | NEAR-USD | Practice: Volume spike continuation | 2026-11-25T18:00:00Z |      2.884    |      12.18 | 2026-11-26T18:00:00Z | time          |    0.6204 |    5.094  | closed   |
-| 457b8ea424 | PAPER  | LTC-USD  | Moving average cross                | 2026-11-26T20:00:00Z |     43.613    |      10.59 | nan                  | nan           |  nan      |  nan      | open     |
+| 457b8ea424 | PAPER  | LTC-USD  | Moving average cross                | 2026-11-26T20:00:00Z |     43.613    |      10.59 | 2026-12-03T20:00:00Z | time          |   -1.1182 |  -10.5586 | closed   |
 | cc0ec3b2e0 | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-11-27T03:00:00Z |    750.93     |      10.64 | 2026-11-28T03:00:00Z | time          |   -0.1742 |   -1.6376 | closed   |
 | 839b1c4a86 | PAPER  | UNI-USD  | Moving average cross                | 2026-11-28T15:00:00Z |      4.6774   |      10.54 | nan                  | nan           |  nan      |  nan      | open     |
 | 9c3b9b56ef | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-12-01T03:00:00Z |    861.33     |      11.37 | 2026-12-02T03:00:00Z | time          |   -0.8559 |   -7.5274 | closed   |
