@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-13T01:33:38Z",
-  "candle": "2026-11-13T00:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 00:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-13T02:35:12Z",
   "candle": "2026-11-13T01:00:00Z",
   "mode": "PAPER",
@@ -6265,5 +6253,30 @@
    "457b8ea424"
   ],
   "skipped": []
+ },
+ {
+  "time": "2026-12-03T21:18:15Z",
+  "candle": "2026-12-03T20:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "BTC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ETH Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "SOL Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "SUI Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ADA Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "DOGE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "XLM Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "TAO Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "AVAX Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "AAVE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ONDO Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ENA Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
  }
 ]
