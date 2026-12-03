@@ -3,7 +3,7 @@
   "halt_reason": "",
   "last_daily_summary": "2026-12-02",
   "last_weekly_summary": "2026-11-23",
-  "last_run": "2026-12-03T01:18:19Z",
+  "last_run": "2026-12-03T01:49:05Z",
   "consecutive_errors": 0,
   "last_prices": {
     "BTC-USD": 59188.26,
@@ -32,6 +32,6 @@
     "ONDO-USD": 0.27745,
     "ENA-USD": 0.10632
   },
-  "gbp_per_usd": 0.76949,
+  "gbp_per_usd": 0.76957,
   "last_candle": "2026-12-03T00:00:00Z"
 }
