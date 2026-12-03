@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-12T14:48:14Z",
-  "candle": "2026-11-12T13:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold AAVE (stop, -\u00a31.92)",
-  "opened": [],
-  "closed": [
-   "29eead7032"
-  ],
-  "skipped": []
- },
- {
   "time": "2026-11-12T15:49:39Z",
   "candle": "2026-11-12T14:00:00Z",
   "mode": "PAPER",
@@ -6213,6 +6199,18 @@
   "coins_checked": 25,
   "setups": 5,
   "text": "No trade: none of the 5 setups fired on the 08:00 candle",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-03T10:01:15Z",
+  "candle": "2026-12-03T09:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: none of the 5 setups fired on the 09:00 candle",
   "opened": [],
   "closed": [],
   "skipped": []
