@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-12T10:42:18Z",
-  "candle": "2026-11-12T09:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 09:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-12T11:43:51Z",
   "candle": "2026-11-12T10:00:00Z",
   "mode": "PAPER",
@@ -6213,6 +6201,20 @@
   "text": "No trade: none of the 5 setups fired on the 04:00 candle",
   "opened": [],
   "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-03T06:26:05Z",
+  "candle": "2026-12-03T05:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "Sold AERO (stop, -\u00a31.67)",
+  "opened": [],
+  "closed": [
+   "482ba6323a"
+  ],
   "skipped": []
  }
 ]
