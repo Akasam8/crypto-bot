@@ -1,12 +1,12 @@
 # Journal summary
 
-Mode: PAPER. Closed trades: 33. Open: 2. Pot after closed trades: £81.93 (started £100).
+Mode: PAPER. Closed trades: 35. Open: 0. Pot after closed trades: £78.55 (started £100).
 
-Win rate 33%, total £-18.07, average -3.58% per trade after fees.
+Win rate 31%, total £-21.45, average -4.29% per trade after fees.
 
 | Setup | Trades | Win rate | Avg % | Total £ |
 |---|---|---|---|---|
-| Moving average cross | 8 | 25% | -5.63% | £-5.51 |
+| Moving average cross | 10 | 20% | -7.70% | £-8.89 |
 | Practice: Volume spike continuation | 25 | 36% | -2.92% | £-12.55 |
 
 ## Last 40 trades
@@ -44,7 +44,7 @@ Win rate 33%, total £-18.07, average -3.58% per trade after fees.
 | a24d3c997c | PAPER  | NEAR-USD | Practice: Volume spike continuation | 2026-11-25T18:00:00Z |      2.884    |      12.18 | 2026-11-26T18:00:00Z | time          |    0.6204 |    5.094  | closed   |
 | 457b8ea424 | PAPER  | LTC-USD  | Moving average cross                | 2026-11-26T20:00:00Z |     43.613    |      10.59 | 2026-12-03T20:00:00Z | time          |   -1.1182 |  -10.5586 | closed   |
 | cc0ec3b2e0 | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-11-27T03:00:00Z |    750.93     |      10.64 | 2026-11-28T03:00:00Z | time          |   -0.1742 |   -1.6376 | closed   |
-| 839b1c4a86 | PAPER  | UNI-USD  | Moving average cross                | 2026-11-28T15:00:00Z |      4.6774   |      10.54 | nan                  | nan           |  nan      |  nan      | open     |
+| 839b1c4a86 | PAPER  | UNI-USD  | Moving average cross                | 2026-11-28T15:00:00Z |      4.6774   |      10.54 | 2026-12-04T23:00:00Z | stop          |   -1.6879 |  -16.0139 | closed   |
 | 9c3b9b56ef | PAPER  | ZEC-USD  | Practice: Volume spike continuation | 2026-12-01T03:00:00Z |    861.33     |      11.37 | 2026-12-02T03:00:00Z | time          |   -0.8559 |   -7.5274 | closed   |
-| e3d77ea0b9 | PAPER  | ADA-USD  | Moving average cross                | 2026-12-01T15:00:00Z |      0.15014  |      10.56 | nan                  | nan           |  nan      |  nan      | open     |
+| e3d77ea0b9 | PAPER  | ADA-USD  | Moving average cross                | 2026-12-01T15:00:00Z |      0.15014  |      10.56 | 2026-12-04T23:00:00Z | stop          |   -1.6911 |  -16.0139 | closed   |
 | 482ba6323a | PAPER  | AERO-USD | Practice: Volume spike continuation | 2026-12-02T14:00:00Z |      0.40485  |      18.7  | 2026-12-03T06:00:00Z | stop          |   -1.6731 |   -8.947  | closed   |

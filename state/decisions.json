@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-14T03:43:57Z",
-  "candle": "2026-11-14T02:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold SOL (stop, -\u00a31.80)",
-  "opened": [],
-  "closed": [
-   "ab55dd908c"
-  ],
-  "skipped": []
- },
- {
   "time": "2026-11-14T04:45:32Z",
   "candle": "2026-11-14T03:00:00Z",
   "mode": "PAPER",
@@ -6272,6 +6258,21 @@
   "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
   "opened": [],
   "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-04T23:27:18Z",
+  "candle": "2026-12-04T22:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "Sold UNI (stop, -\u00a31.69). Sold ADA (stop, -\u00a31.69)",
+  "opened": [],
+  "closed": [
+   "839b1c4a86",
+   "e3d77ea0b9"
+  ],
   "skipped": []
  }
 ]
