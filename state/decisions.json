@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-14T10:54:12Z",
-  "candle": "2026-11-14T09:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 09:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-14T11:55:38Z",
   "candle": "2026-11-14T10:00:00Z",
   "mode": "PAPER",
@@ -6277,5 +6265,17 @@
   "skipped": [
    "QNT Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-05T06:06:23Z",
+  "candle": "2026-12-05T05:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
