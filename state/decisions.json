@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-14T18:34:51Z",
-  "candle": "2026-11-14T17:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 17:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-14T19:36:18Z",
   "candle": "2026-11-14T18:00:00Z",
   "mode": "PAPER",
@@ -6277,5 +6265,25 @@
   "opened": [],
   "closed": [],
   "skipped": []
+ },
+ {
+  "time": "2026-12-05T14:17:17Z",
+  "candle": "2026-12-05T13:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "HYPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "NEAR Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "VVV Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "XLM Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "QNT Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "PEPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "HBAR Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
  }
 ]
