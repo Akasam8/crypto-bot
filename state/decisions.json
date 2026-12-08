@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-17T12:55:58Z",
-  "candle": "2026-11-17T11:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought AAVE (Practice: Volume spike continuation) at $113.79",
-  "opened": [
-   "d0b040da5d"
-  ],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-17T13:57:40Z",
   "candle": "2026-11-17T12:00:00Z",
   "mode": "PAPER",
@@ -6262,6 +6248,18 @@
  {
   "time": "2026-12-08T07:50:53Z",
   "candle": "2026-12-08T06:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-08T08:21:36Z",
+  "candle": "2026-12-08T07:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
