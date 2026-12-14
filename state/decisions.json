@@ -1,29 +1,5 @@
 [
  {
-  "time": "2026-11-23T14:55:03Z",
-  "candle": "2026-11-23T13:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought BTC (Practice: Volume spike continuation) at $63,658.44. Bought ETH (Practice: Volume spike continuation) at $1,818.57. Bought XRP (Practice: Volume spike continuation) at $1.01",
-  "opened": [
-   "12841e74d9",
-   "770663ed3d",
-   "95a4ae70a8"
-  ],
-  "closed": [],
-  "skipped": [
-   "QNT Practice: Volume spike continuation: already 4 open positions",
-   "LINK Practice: Volume spike continuation: already 4 open positions",
-   "TAO Practice: Volume spike continuation: already 4 open positions",
-   "XLM Practice: Volume spike continuation: already 4 open positions",
-   "DOGE Practice: Volume spike continuation: already 4 open positions",
-   "ONDO Practice: Volume spike continuation: already 4 open positions",
-   "AAVE Practice: Volume spike continuation: already 4 open positions"
-  ]
- },
- {
   "time": "2026-11-23T15:56:34Z",
   "candle": "2026-11-23T14:00:00Z",
   "mode": "PAPER",
@@ -6275,6 +6251,18 @@
  {
   "time": "2026-12-14T22:42:15Z",
   "candle": "2026-12-14T21:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-14T23:13:04Z",
+  "candle": "2026-12-14T22:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
