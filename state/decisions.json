@@ -1,24 +1,5 @@
 [
  {
-  "time": "2026-11-25T18:40:29Z",
-  "candle": "2026-11-25T17:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought ZEC (Practice: Volume spike continuation) at $742.52. Bought NEAR (Practice: Volume spike continuation) at $2.88",
-  "opened": [
-   "a295731fc1",
-   "a24d3c997c"
-  ],
-  "closed": [],
-  "skipped": [
-   "PUMP Practice: Volume spike continuation: already 4 open positions",
-   "UNI Practice: Volume spike continuation: already 4 open positions",
-   "AAVE Practice: Volume spike continuation: already 4 open positions"
-  ]
- },
- {
   "time": "2026-11-25T19:41:51Z",
   "candle": "2026-11-25T18:00:00Z",
   "mode": "PAPER",
@@ -6269,6 +6250,20 @@
    "UNI Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
    "PEPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
    "AAVE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
+ },
+ {
+  "time": "2026-12-17T03:30:03Z",
+  "candle": "2026-12-17T02:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "VVV Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
  }
 ]
