@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-26T09:31:49Z",
-  "candle": "2026-11-26T08:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 08:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-26T10:33:16Z",
   "candle": "2026-11-26T09:00:00Z",
   "mode": "PAPER",
@@ -6274,5 +6262,17 @@
   "skipped": [
    "UNI Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-17T18:22:48Z",
+  "candle": "2026-12-17T17:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
