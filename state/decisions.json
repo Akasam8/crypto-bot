@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-26T13:37:43Z",
-  "candle": "2026-11-26T12:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 12:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-26T14:39:03Z",
   "candle": "2026-11-26T13:00:00Z",
   "mode": "PAPER",
@@ -6281,5 +6269,17 @@
   "skipped": [
    "AERO Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-17T22:30:08Z",
+  "candle": "2026-12-17T21:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
