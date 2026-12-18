@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-27T14:41:23Z",
-  "candle": "2026-11-27T13:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: 1 signal(s) skipped (already 4 open positions)",
-  "opened": [],
-  "closed": [],
-  "skipped": [
-   "NEAR Moving average cross: already 4 open positions"
-  ]
- },
- {
   "time": "2026-11-27T15:42:54Z",
   "candle": "2026-11-27T14:00:00Z",
   "mode": "PAPER",
@@ -6279,5 +6265,17 @@
    "UNI Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
    "ENA Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-18T23:15:29Z",
+  "candle": "2026-12-18T22:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
