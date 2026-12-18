@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-27T13:40:03Z",
-  "candle": "2026-11-27T12:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 12:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-27T14:41:23Z",
   "candle": "2026-11-27T13:00:00Z",
   "mode": "PAPER",
@@ -6273,6 +6261,23 @@
   "closed": [],
   "skipped": [
    "QNT Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
+ },
+ {
+  "time": "2026-12-18T22:13:53Z",
+  "candle": "2026-12-18T21:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "ETH Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "VVV Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "UNI Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ENA Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
  }
 ]
