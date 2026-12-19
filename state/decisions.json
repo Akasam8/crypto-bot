@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-28T04:31:07Z",
-  "candle": "2026-11-28T03:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 03:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-28T05:32:29Z",
   "candle": "2026-11-28T04:00:00Z",
   "mode": "PAPER",
@@ -6281,6 +6269,20 @@
   "closed": [],
   "skipped": [
    "SOL Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
+ },
+ {
+  "time": "2026-12-19T13:08:01Z",
+  "candle": "2026-12-19T12:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "ONDO Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
  }
 ]
