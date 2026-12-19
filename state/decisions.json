@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-27T18:53:30Z",
-  "candle": "2026-11-27T17:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 17:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-27T19:48:54Z",
   "candle": "2026-11-27T18:00:00Z",
   "mode": "PAPER",
@@ -6279,6 +6267,20 @@
   "closed": [],
   "skipped": [
    "DOGE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
+ },
+ {
+  "time": "2026-12-19T03:22:22Z",
+  "candle": "2026-12-19T02:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "HBAR Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
  }
 ]
