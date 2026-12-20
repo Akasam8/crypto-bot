@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-11-28T15:46:54Z",
-  "candle": "2026-11-28T14:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought UNI (Moving average cross) at $4.68",
-  "opened": [
-   "839b1c4a86"
-  ],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-28T16:48:13Z",
   "candle": "2026-11-28T15:00:00Z",
   "mode": "PAPER",
@@ -6278,6 +6264,18 @@
  {
   "time": "2026-12-19T23:59:13Z",
   "candle": "2026-12-19T22:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-20T00:27:35Z",
+  "candle": "2026-12-19T23:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
