@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-11-30T16:56:01Z",
-  "candle": "2026-11-30T15:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 15:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-11-30T17:57:21Z",
   "candle": "2026-11-30T16:00:00Z",
   "mode": "PAPER",
@@ -6288,5 +6276,19 @@
   "opened": [],
   "closed": [],
   "skipped": []
+ },
+ {
+  "time": "2026-12-22T01:12:03Z",
+  "candle": "2026-12-22T00:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "ONDO Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
  }
 ]
