@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-12-01T02:40:00Z",
-  "candle": "2026-12-01T01:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: 1 signal(s) skipped (already 4 open positions)",
-  "opened": [],
-  "closed": [],
-  "skipped": [
-   "ZEC Moving average cross: already 4 open positions"
-  ]
- },
- {
   "time": "2026-12-01T03:41:27Z",
   "candle": "2026-12-01T02:00:00Z",
   "mode": "PAPER",
@@ -6274,6 +6260,18 @@
  {
   "time": "2026-12-22T10:59:00Z",
   "candle": "2026-12-22T09:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-22T11:30:10Z",
+  "candle": "2026-12-22T10:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
