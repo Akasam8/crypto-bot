@@ -1,33 +1,5 @@
 [
  {
-  "time": "2026-12-01T03:41:27Z",
-  "candle": "2026-12-01T02:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Sold TAO (time, -\u00a30.24). Bought ZEC (Practice: Volume spike continuation) at $861.33",
-  "opened": [
-   "9c3b9b56ef"
-  ],
-  "closed": [
-   "5e9599e0cc"
-  ],
-  "skipped": [
-   "NEAR Practice: Volume spike continuation: already 4 open positions",
-   "SUI Practice: Volume spike continuation: already 4 open positions",
-   "QNT Practice: Volume spike continuation: already 4 open positions",
-   "ADA Practice: Volume spike continuation: already 4 open positions",
-   "LINK Practice: Volume spike continuation: already 4 open positions",
-   "PUMP Practice: Volume spike continuation: already 4 open positions",
-   "ENA Practice: Volume spike continuation: already 4 open positions",
-   "TAO Practice: Volume spike continuation: already 4 open positions",
-   "VVV Practice: Volume spike continuation: already 4 open positions",
-   "DOGE Practice: Volume spike continuation: already 4 open positions",
-   "ONDO Practice: Volume spike continuation: already 4 open positions"
-  ]
- },
- {
   "time": "2026-12-01T04:42:47Z",
   "candle": "2026-12-01T03:00:00Z",
   "mode": "PAPER",
@@ -6272,6 +6244,18 @@
  {
   "time": "2026-12-22T11:30:10Z",
   "candle": "2026-12-22T10:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-22T12:00:58Z",
+  "candle": "2026-12-22T11:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
