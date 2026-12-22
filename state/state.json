@@ -3,7 +3,7 @@
   "halt_reason": "pot fell to \u00a379.98 (floor \u00a380)",
   "last_daily_summary": "2026-12-21",
   "last_weekly_summary": "2026-12-14",
-  "last_run": "2026-12-22T01:12:03Z",
+  "last_run": "2026-12-22T01:42:54Z",
   "consecutive_errors": 0,
   "last_prices": {
     "BTC-USD": 44972.17,
@@ -32,6 +32,6 @@
     "ONDO-USD": 0.15456,
     "ENA-USD": 0.12082
   },
-  "gbp_per_usd": 0.783203,
+  "gbp_per_usd": 0.783659,
   "last_candle": "2026-12-22T00:00:00Z"
 }
