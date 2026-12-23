@@ -1,19 +1,5 @@
 [
  {
-  "time": "2026-12-02T14:32:06Z",
-  "candle": "2026-12-02T13:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "Bought AERO (Practice: Volume spike continuation) at $0.4048",
-  "opened": [
-   "482ba6323a"
-  ],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-12-02T15:33:43Z",
   "candle": "2026-12-02T14:00:00Z",
   "mode": "PAPER",
@@ -6281,6 +6267,18 @@
  {
   "time": "2026-12-23T22:34:24Z",
   "candle": "2026-12-23T21:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-23T23:05:26Z",
+  "candle": "2026-12-23T22:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
