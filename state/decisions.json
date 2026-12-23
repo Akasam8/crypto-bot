@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-12-02T08:53:57Z",
-  "candle": "2026-12-02T07:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 07:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-12-02T09:55:24Z",
   "candle": "2026-12-02T08:00:00Z",
   "mode": "PAPER",
@@ -6287,5 +6275,17 @@
   "skipped": [
    "ZEC Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-23T17:24:12Z",
+  "candle": "2026-12-23T16:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
