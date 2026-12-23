@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-12-02T11:58:11Z",
-  "candle": "2026-12-02T10:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: none of the 5 setups fired on the 10:00 candle",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-12-02T12:59:40Z",
   "candle": "2026-12-02T11:00:00Z",
   "mode": "PAPER",
@@ -6289,5 +6277,17 @@
   "skipped": [
    "QNT Moving average cross: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-23T20:30:10Z",
+  "candle": "2026-12-23T19:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
