@@ -1,30 +1,5 @@
 [
  {
-  "time": "2026-12-03T16:40:55Z",
-  "candle": "2026-12-03T15:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
-  "opened": [],
-  "closed": [],
-  "skipped": [
-   "BTC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "ETH Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "SOL Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "HYPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "SUI Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "LINK Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "LTC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "XLM Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "AVAX Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "HBAR Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "LIGHTER Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "ONDO Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
-  ]
- },
- {
   "time": "2026-12-03T17:42:41Z",
   "candle": "2026-12-03T16:00:00Z",
   "mode": "PAPER",
@@ -6259,5 +6234,17 @@
   "skipped": [
    "LIGHTER Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
+ },
+ {
+  "time": "2026-12-25T01:20:39Z",
+  "candle": "2026-12-25T00:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
  }
 ]
