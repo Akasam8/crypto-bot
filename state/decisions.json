@@ -1,21 +1,5 @@
 [
  {
-  "time": "2026-12-06T13:50:16Z",
-  "candle": "2026-12-06T12:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
-  "opened": [],
-  "closed": [],
-  "skipped": [
-   "BTC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "XRP Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
-   "PEPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
-  ]
- },
- {
   "time": "2026-12-06T14:51:46Z",
   "candle": "2026-12-06T13:00:00Z",
   "mode": "PAPER",
@@ -6198,6 +6182,18 @@
  {
   "time": "2026-12-27T21:49:51Z",
   "candle": "2026-12-27T20:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-27T22:20:41Z",
+  "candle": "2026-12-27T21:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
