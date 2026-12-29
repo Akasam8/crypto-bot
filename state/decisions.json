@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-12-08T10:55:15Z",
-  "candle": "2026-12-08T09:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-12-08T11:56:46Z",
   "candle": "2026-12-08T10:00:00Z",
   "mode": "PAPER",
@@ -6203,6 +6191,18 @@
  {
   "time": "2026-12-29T18:39:41Z",
   "candle": "2026-12-29T17:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": []
+ },
+ {
+  "time": "2026-12-29T19:10:34Z",
+  "candle": "2026-12-29T18:00:00Z",
   "mode": "PAPER",
   "btc_trend": "down",
   "coins_checked": 25,
