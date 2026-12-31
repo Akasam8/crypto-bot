@@ -1,17 +1,5 @@
 [
  {
-  "time": "2026-12-09T16:38:06Z",
-  "candle": "2026-12-09T15:00:00Z",
-  "mode": "PAPER",
-  "btc_trend": "down",
-  "coins_checked": 25,
-  "setups": 5,
-  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
-  "opened": [],
-  "closed": [],
-  "skipped": []
- },
- {
   "time": "2026-12-09T17:39:41Z",
   "candle": "2026-12-09T16:00:00Z",
   "mode": "PAPER",
@@ -6225,6 +6213,34 @@
   "closed": [],
   "skipped": [
    "LINK Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
+  ]
+ },
+ {
+  "time": "2026-12-31T01:04:12Z",
+  "candle": "2026-12-31T00:00:00Z",
+  "mode": "PAPER",
+  "btc_trend": "down",
+  "coins_checked": 25,
+  "setups": 5,
+  "text": "No trade: bot is halted (pot fell to \u00a379.98 (floor \u00a380))",
+  "opened": [],
+  "closed": [],
+  "skipped": [
+   "BTC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ETH Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "ZEC Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "XRP Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "SOL Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "HYPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "SUI Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "LINK Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "XLM Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "QNT Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "AVAX Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "PEPE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "HBAR Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "LIGHTER Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)",
+   "AAVE Practice: Volume spike continuation: bot is halted: pot fell to \u00a379.98 (floor \u00a380)"
   ]
  }
 ]
