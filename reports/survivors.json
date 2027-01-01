@@ -4,27 +4,27 @@
     "family": "trend_breakout",
     "title": "Trend breakout",
     "rule": "Price breaks above its highest point of the last 20 days while above its 20 day average, with BTC above its 50 day average.",
-    "key": "trend_breakout[btc_filter=True,days=20]|72h|timed",
+    "key": "trend_breakout[btc_filter=True,days=20]|168h|timed",
     "params": {
       "days": 20,
       "btc_filter": true
     },
-    "hold": 72,
+    "hold": 168,
     "profile": "timed",
     "test": {
-      "n": 223,
-      "win_rate": 0.4260089686098655,
-      "avg_net_pct": 2.314045442359337,
-      "profit_factor": 1.7077407163197178,
-      "positive_month_share": 0.42857142857142855,
-      "typical_stop_pct": 13.517737052859625,
+      "n": 164,
+      "win_rate": 0.43902439024390244,
+      "avg_net_pct": 4.507558934792125,
+      "profit_factor": 2.0486723085437735,
+      "positive_month_share": 0.5714285714285714,
+      "typical_stop_pct": 15.0,
       "typical_target_pct": null,
       "worst_losing_streak": 15
     },
     "recent": {
-      "n": 114,
-      "win_rate": 0.5175438596491229,
-      "avg_net_pct": 5.323839270042304
+      "n": 52,
+      "win_rate": 0.5384615384615384,
+      "avg_net_pct": 8.817147591643343
     }
   },
   {
@@ -39,47 +39,47 @@
     "hold": 168,
     "profile": "runner",
     "test": {
-      "n": 143,
-      "win_rate": 0.46853146853146854,
-      "avg_net_pct": 2.178708772318765,
-      "profit_factor": 1.4703935779117965,
+      "n": 136,
+      "win_rate": 0.47794117647058826,
+      "avg_net_pct": 2.75384749822628,
+      "profit_factor": 1.605478250298971,
       "positive_month_share": 0.5714285714285714,
-      "typical_stop_pct": 14.56778561249309,
-      "typical_target_pct": 29.13557122498618,
-      "worst_losing_streak": 10
+      "typical_stop_pct": 14.74250627222532,
+      "typical_target_pct": 29.48501254445064,
+      "worst_losing_streak": 7
     },
     "recent": {
-      "n": 71,
-      "win_rate": 0.4647887323943662,
-      "avg_net_pct": 3.6586924859077836
+      "n": 43,
+      "win_rate": 0.5348837209302325,
+      "avg_net_pct": 5.035860484180279
     }
   },
   {
     "status": "candidate",
-    "family": "ma_cross",
-    "title": "Moving average cross",
-    "rule": "The 2 day average crosses above the 10 day average.",
-    "key": "ma_cross[fast=48,slow=240]|168h|timed",
+    "family": "oversold_bounce",
+    "title": "Oversold bounce in a BTC uptrend",
+    "rule": "RSI(14) drops below 25 while BTC is above its 50 day average.",
+    "key": "oversold_bounce[mode=below,threshold=25]|168h|timed",
     "params": {
-      "fast": 48,
-      "slow": 240
+      "threshold": 25,
+      "mode": "below"
     },
     "hold": 168,
     "profile": "timed",
     "test": {
-      "n": 456,
-      "win_rate": 0.42105263157894735,
-      "avg_net_pct": 1.2399141900631045,
-      "profit_factor": 1.304266993234929,
-      "positive_month_share": 0.5833333333333334,
+      "n": 215,
+      "win_rate": 0.4046511627906977,
+      "avg_net_pct": 1.0236862457222766,
+      "profit_factor": 1.2881784439554038,
+      "positive_month_share": 0.42857142857142855,
       "typical_stop_pct": 15.0,
       "typical_target_pct": null,
-      "worst_losing_streak": 29
+      "worst_losing_streak": 16
     },
     "recent": {
-      "n": 141,
-      "win_rate": 0.46808510638297873,
-      "avg_net_pct": 4.563665682887639
+      "n": 83,
+      "win_rate": 0.43373493975903615,
+      "avg_net_pct": 2.7399778104608177
     }
   }
 ]

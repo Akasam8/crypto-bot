@@ -4,64 +4,64 @@
     "BTC-USD",
     "ETH-USD",
     "ZEC-USD",
-    "XRP-USD",
     "SOL-USD",
+    "XRP-USD",
     "HYPE-USD",
     "NEAR-USD",
-    "VVV-USD",
-    "SUI-USD",
     "ADA-USD",
-    "LINK-USD",
+    "VVV-USD",
     "LTC-USD",
+    "TAO-USD",
+    "STRK-USD",
+    "LINK-USD",
+    "SUI-USD",
+    "XLM-USD",
     "DOGE-USD",
     "UNI-USD",
-    "XLM-USD",
-    "QNT-USD",
-    "TAO-USD",
     "AERO-USD",
-    "AVAX-USD",
-    "PEPE-USD",
     "HBAR-USD",
-    "LIGHTER-USD",
     "AAVE-USD",
+    "ALGO-USD",
+    "MON-USD",
+    "QNT-USD",
     "ONDO-USD",
-    "ENA-USD"
+    "PEPE-USD"
   ],
-  "data_from": "2025-12-01",
-  "data_to": "2026-12-01",
+  "data_from": "2026-01-01",
+  "data_to": "2027-01-01",
   "train_window": [
-    "2025-12-10",
-    "2026-07-25"
+    "2026-01-09",
+    "2026-08-25"
   ],
   "test_window": [
-    "2026-08-01",
-    "2026-12-01"
+    "2026-09-01",
+    "2027-01-01"
   ],
   "folds": [
     {
       "train": [
-        "2025-12-10",
-        "2026-04-03"
+        "2026-01-09",
+        "2026-05-02"
       ],
       "test": [
-        "2026-04-10",
-        "2026-06-10"
+        "2026-05-09",
+        "2026-07-09"
       ]
     },
     {
       "train": [
-        "2026-02-10",
-        "2026-06-03"
+        "2026-03-09",
+        "2026-07-02"
       ],
       "test": [
-        "2026-06-10",
-        "2026-07-25"
+        "2026-07-09",
+        "2026-08-25"
       ]
     }
   ],
   "benchmarks": {
-    "btc_hold_pct": -3.73,
-    "equal_weight_hold_pct": 19.64
+    "btc_hold_pct": -36.57,
+    "equal_weight_hold_pct": -5.74
   },
   "families": [
     {
@@ -91,107 +91,105 @@
         },
         "rule": "RSI(14) drops below 25 while BTC is above its 50 day average.",
         "year_stats": {
-          "n": 224,
-          "win_rate": 0.4017857142857143,
-          "avg_net_pct": 0.4767440704897071,
-          "median_net_pct": -1.2666242964453678,
-          "avg_win_pct": 9.986479927662344,
-          "avg_loss_pct": -5.910391952984453,
-          "profit_factor": 1.13483797998557,
-          "t_stat": 0.625191315176348,
-          "max_drawdown_pct_of_stake": 186.01458990369164,
-          "worst_losing_streak": 14,
-          "months_with_trades": 8,
-          "positive_month_share": 0.375,
+          "n": 215,
+          "win_rate": 0.4046511627906977,
+          "avg_net_pct": 1.0236862457222766,
+          "median_net_pct": -1.1084644990857706,
+          "avg_win_pct": 11.308385652643983,
+          "avg_loss_pct": -5.966695382419821,
+          "profit_factor": 1.2881784439554038,
+          "t_stat": 1.2031864939150392,
+          "max_drawdown_pct_of_stake": 173.1314765822237,
+          "worst_losing_streak": 16,
+          "months_with_trades": 7,
+          "positive_month_share": 0.42857142857142855,
           "monthly_net_pct": {
-            "2026-01": -9.68,
-            "2026-03": -113.06,
-            "2026-04": 118.86,
-            "2026-05": -60.58,
-            "2026-07": -8.85,
-            "2026-08": 34.23,
-            "2026-09": 302.58,
-            "2026-10": -156.71
+            "2026-03": -86.41,
+            "2026-04": 150.64,
+            "2026-05": -52.21,
+            "2026-07": -51.48,
+            "2026-08": 32.14,
+            "2026-09": 365.47,
+            "2026-10": -138.05
           },
           "by_year": {
             "2026": {
-              "n": 224,
-              "avg_net_pct": 0.477
+              "n": 215,
+              "avg_net_pct": 1.024
             }
           },
-          "avg_net_pct_maker_entry": 0.8275356956734666,
-          "avg_hold_hours": 165.23214285714286,
+          "avg_net_pct_maker_entry": 1.3763873947098408,
+          "avg_hold_hours": 163.82790697674417,
           "exit_mix": {
             "target": 0.0,
-            "stop": 0.049107142857142856,
-            "time": 0.9508928571428571
+            "stop": 0.06511627906976744,
+            "time": 0.9348837209302325
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 224,
-              "avg_net_pct": 0.477,
-              "win_rate": 0.402
+              "n": 215,
+              "avg_net_pct": 1.024,
+              "win_rate": 0.405
             },
             "high volatility: yes": {
-              "n": 38,
-              "avg_net_pct": 7.631,
-              "win_rate": 0.632
+              "n": 34,
+              "avg_net_pct": 10.618,
+              "win_rate": 0.735
             },
             "high volatility: no": {
-              "n": 115,
-              "avg_net_pct": -1.559,
-              "win_rate": 0.348
+              "n": 96,
+              "avg_net_pct": -1.593,
+              "win_rate": 0.323
             }
           },
           "typical_stop_pct": 15.0,
           "typical_target_pct": null
         },
         "recent_stats": {
-          "n": 105,
-          "win_rate": 0.45714285714285713,
-          "avg_net_pct": 1.7152594672517822,
-          "median_net_pct": -0.8836122306241756,
-          "avg_win_pct": 11.07155056640689,
-          "avg_loss_pct": -6.163722510984096,
-          "profit_factor": 1.5126266613519954,
-          "t_stat": 1.4785131792239312,
-          "max_drawdown_pct_of_stake": 186.01458990369164,
-          "worst_losing_streak": 14,
-          "months_with_trades": 3,
-          "positive_month_share": 0.6666666666666666,
+          "n": 83,
+          "win_rate": 0.43373493975903615,
+          "avg_net_pct": 2.7399778104608177,
+          "median_net_pct": -0.905326273155882,
+          "avg_win_pct": 14.405740662223124,
+          "avg_loss_pct": -6.195500118548611,
+          "profit_factor": 1.7809997782078797,
+          "t_stat": 1.757204848132408,
+          "max_drawdown_pct_of_stake": 146.81928355071477,
+          "worst_losing_streak": 16,
+          "months_with_trades": 2,
+          "positive_month_share": 0.5,
           "monthly_net_pct": {
-            "2026-08": 34.23,
-            "2026-09": 302.58,
-            "2026-10": -156.71
+            "2026-09": 365.47,
+            "2026-10": -138.05
           },
           "by_year": {
             "2026": {
-              "n": 105,
-              "avg_net_pct": 1.715
+              "n": 83,
+              "avg_net_pct": 2.74
             }
           },
-          "avg_net_pct_maker_entry": 2.0703750863394497,
-          "avg_hold_hours": 164.92380952380952,
+          "avg_net_pct_maker_entry": 3.0986709998240287,
+          "avg_hold_hours": 163.46987951807228,
           "exit_mix": {
             "target": 0.0,
-            "stop": 0.047619047619047616,
-            "time": 0.9523809523809523
+            "stop": 0.060240963855421686,
+            "time": 0.9397590361445783
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 105,
-              "avg_net_pct": 1.715,
-              "win_rate": 0.457
+              "n": 83,
+              "avg_net_pct": 2.74,
+              "win_rate": 0.434
             },
             "high volatility: yes": {
-              "n": 38,
-              "avg_net_pct": 7.631,
-              "win_rate": 0.632
+              "n": 27,
+              "avg_net_pct": 12.797,
+              "win_rate": 0.741
             },
             "high volatility: no": {
-              "n": 67,
-              "avg_net_pct": -1.64,
-              "win_rate": 0.358
+              "n": 56,
+              "avg_net_pct": -2.109,
+              "win_rate": 0.286
             }
           },
           "typical_stop_pct": 15.0,
@@ -228,144 +226,6 @@
       "family": "trend_pullback",
       "title": "Trend pullback",
       "configs_tested": 24,
-      "candidate": {
-        "key": "trend_pullback[fast=20]|168h|timed",
-        "config": {
-          "family": "trend_pullback",
-          "params": {
-            "fast": 20
-          },
-          "hold": 168,
-          "profile": "timed"
-        },
-        "rule": "In an uptrend (above a rising 200 hour average), price dips to the 20h average and closes back above it.",
-        "year_stats": {
-          "n": 608,
-          "win_rate": 0.37993421052631576,
-          "avg_net_pct": 0.07355906056904322,
-          "median_net_pct": -2.251086835231464,
-          "avg_win_pct": 12.047948700606264,
-          "avg_loss_pct": -7.263533795793286,
-          "profit_factor": 1.016332416318149,
-          "t_stat": 0.12451043196925854,
-          "max_drawdown_pct_of_stake": 608.4730402993105,
-          "worst_losing_streak": 21,
-          "months_with_trades": 12,
-          "positive_month_share": 0.4166666666666667,
-          "monthly_net_pct": {
-            "2025-12": 51.96,
-            "2026-01": -83.76,
-            "2026-02": -139.93,
-            "2026-03": -118.23,
-            "2026-04": 112.68,
-            "2026-05": 27.63,
-            "2026-06": -89.96,
-            "2026-07": -137.07,
-            "2026-08": 220.32,
-            "2026-09": 527.98,
-            "2026-10": -214.79,
-            "2026-11": -112.11
-          },
-          "by_year": {
-            "2025": {
-              "n": 20,
-              "avg_net_pct": 2.598
-            },
-            "2026": {
-              "n": 588,
-              "avg_net_pct": -0.012
-            }
-          },
-          "avg_net_pct_maker_entry": 0.4229430572892396,
-          "avg_hold_hours": 161.46546052631578,
-          "exit_mix": {
-            "target": 0.0,
-            "stop": 0.10526315789473684,
-            "time": 0.8947368421052632
-          },
-          "by_regime": {
-            "BTC above 50d avg: yes": {
-              "n": 326,
-              "avg_net_pct": 0.941,
-              "win_rate": 0.393
-            },
-            "BTC above 50d avg: no": {
-              "n": 222,
-              "avg_net_pct": -1.253,
-              "win_rate": 0.347
-            },
-            "high volatility: yes": {
-              "n": 164,
-              "avg_net_pct": 2.901,
-              "win_rate": 0.433
-            },
-            "high volatility: no": {
-              "n": 209,
-              "avg_net_pct": -1.078,
-              "win_rate": 0.335
-            }
-          },
-          "typical_stop_pct": 15.0,
-          "typical_target_pct": null
-        },
-        "recent_stats": {
-          "n": 195,
-          "win_rate": 0.4,
-          "avg_net_pct": 2.090367825199787,
-          "median_net_pct": -2.3086430196635033,
-          "avg_win_pct": 16.472184087743223,
-          "avg_loss_pct": -7.497509683162503,
-          "profit_factor": 1.4646804769264963,
-          "t_stat": 1.559320513449345,
-          "max_drawdown_pct_of_stake": 395.7697727573494,
-          "worst_losing_streak": 11,
-          "months_with_trades": 4,
-          "positive_month_share": 0.5,
-          "monthly_net_pct": {
-            "2026-08": 206.55,
-            "2026-09": 527.98,
-            "2026-10": -214.79,
-            "2026-11": -112.11
-          },
-          "by_year": {
-            "2026": {
-              "n": 195,
-              "avg_net_pct": 2.09
-            }
-          },
-          "avg_net_pct_maker_entry": 2.446793049527171,
-          "avg_hold_hours": 161.73846153846154,
-          "exit_mix": {
-            "target": 0.0,
-            "stop": 0.1076923076923077,
-            "time": 0.8923076923076924
-          },
-          "by_regime": {
-            "BTC above 50d avg: yes": {
-              "n": 166,
-              "avg_net_pct": 2.558,
-              "win_rate": 0.416
-            },
-            "BTC above 50d avg: no": {
-              "n": 29,
-              "avg_net_pct": -0.588,
-              "win_rate": 0.31
-            },
-            "high volatility: yes": {
-              "n": 119,
-              "avg_net_pct": 3.889,
-              "win_rate": 0.437
-            },
-            "high volatility: no": {
-              "n": 76,
-              "avg_net_pct": -0.725,
-              "win_rate": 0.342
-            }
-          },
-          "typical_stop_pct": 15.0,
-          "typical_target_pct": null
-        }
-      },
       "selected": null,
       "survived": false,
       "fail_reasons": [
@@ -377,128 +237,386 @@
       "title": "Trend breakout",
       "configs_tested": 48,
       "candidate": {
-        "key": "trend_breakout[btc_filter=True,days=20]|72h|timed",
+        "key": "trend_breakout[btc_filter=True,days=20]|168h|timed",
         "config": {
           "family": "trend_breakout",
           "params": {
             "days": 20,
             "btc_filter": true
           },
-          "hold": 72,
+          "hold": 168,
           "profile": "timed"
         },
         "rule": "Price breaks above its highest point of the last 20 days while above its 20 day average, with BTC above its 50 day average.",
         "year_stats": {
-          "n": 223,
-          "win_rate": 0.4260089686098655,
-          "avg_net_pct": 2.314045442359337,
-          "median_net_pct": -1.4020165814302432,
-          "avg_win_pct": 13.106927367402829,
-          "avg_loss_pct": -5.696296611383879,
-          "profit_factor": 1.7077407163197178,
-          "t_stat": 2.237656393688636,
-          "max_drawdown_pct_of_stake": 161.7788107536194,
+          "n": 164,
+          "win_rate": 0.43902439024390244,
+          "avg_net_pct": 4.507558934792125,
+          "median_net_pct": -1.5154257118346226,
+          "avg_win_pct": 20.057900030017997,
+          "avg_loss_pct": -7.662273226688993,
+          "profit_factor": 2.0486723085437735,
+          "t_stat": 2.2625560898789963,
+          "max_drawdown_pct_of_stake": 170.03221714646816,
           "worst_losing_streak": 15,
           "months_with_trades": 7,
-          "positive_month_share": 0.42857142857142855,
+          "positive_month_share": 0.5714285714285714,
           "monthly_net_pct": {
-            "2026-03": -84.77,
-            "2026-04": -72.11,
-            "2026-05": 112.4,
-            "2026-07": -46.41,
-            "2026-08": 345.65,
-            "2026-09": 292.05,
-            "2026-10": -30.78
+            "2026-03": -157.85,
+            "2026-04": -1.3,
+            "2026-05": 151.19,
+            "2026-07": -25.55,
+            "2026-08": 314.26,
+            "2026-09": 437.27,
+            "2026-10": 21.22
           },
           "by_year": {
             "2026": {
-              "n": 223,
-              "avg_net_pct": 2.314
+              "n": 164,
+              "avg_net_pct": 4.508
             }
           },
-          "avg_net_pct_maker_entry": 2.6712515860483768,
-          "avg_hold_hours": 71.72645739910314,
+          "avg_net_pct_maker_entry": 4.87242323032507,
+          "avg_hold_hours": 161.07926829268294,
           "exit_mix": {
             "target": 0.0,
-            "stop": 0.04035874439461883,
-            "time": 0.9596412556053812
+            "stop": 0.0975609756097561,
+            "time": 0.9024390243902439
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 223,
-              "avg_net_pct": 2.314,
-              "win_rate": 0.426
+              "n": 164,
+              "avg_net_pct": 4.508,
+              "win_rate": 0.439
             },
             "high volatility: yes": {
-              "n": 77,
-              "avg_net_pct": 3.052,
-              "win_rate": 0.455
+              "n": 42,
+              "avg_net_pct": 10.496,
+              "win_rate": 0.548
             },
             "high volatility: no": {
-              "n": 95,
-              "avg_net_pct": 4.61,
-              "win_rate": 0.526
+              "n": 53,
+              "avg_net_pct": 5.781,
+              "win_rate": 0.509
             }
           },
-          "typical_stop_pct": 13.517737052859625,
+          "typical_stop_pct": 15.0,
           "typical_target_pct": null
         },
         "recent_stats": {
-          "n": 114,
-          "win_rate": 0.5175438596491229,
-          "avg_net_pct": 5.323839270042304,
-          "median_net_pct": 0.2626897764823499,
-          "avg_win_pct": 15.769161304809487,
-          "avg_loss_pct": -5.881142549071586,
-          "profit_factor": 2.8763134473547374,
-          "t_stat": 2.996191685888714,
-          "max_drawdown_pct_of_stake": 79.49676594336185,
-          "worst_losing_streak": 12,
-          "months_with_trades": 3,
-          "positive_month_share": 0.6666666666666666,
+          "n": 52,
+          "win_rate": 0.5384615384615384,
+          "avg_net_pct": 8.817147591643343,
+          "median_net_pct": 1.973710462383138,
+          "avg_win_pct": 24.29874221788289,
+          "avg_loss_pct": -9.244712805636123,
+          "profit_factor": 3.066458978611763,
+          "t_stat": 1.6449532138671652,
+          "max_drawdown_pct_of_stake": 59.21390966862256,
+          "worst_losing_streak": 5,
+          "months_with_trades": 2,
+          "positive_month_share": 1.0,
           "monthly_net_pct": {
-            "2026-08": 345.65,
-            "2026-09": 292.05,
-            "2026-10": -30.78
+            "2026-09": 437.27,
+            "2026-10": 21.22
           },
           "by_year": {
             "2026": {
-              "n": 114,
-              "avg_net_pct": 5.324
+              "n": 52,
+              "avg_net_pct": 8.817
             }
           },
-          "avg_net_pct_maker_entry": 5.691553422107293,
-          "avg_hold_hours": 70.56140350877193,
+          "avg_net_pct_maker_entry": 9.19705783261168,
+          "avg_hold_hours": 157.48076923076923,
           "exit_mix": {
             "target": 0.0,
-            "stop": 0.07017543859649122,
-            "time": 0.9298245614035088
+            "stop": 0.09615384615384616,
+            "time": 0.9038461538461539
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 114,
-              "avg_net_pct": 5.324,
-              "win_rate": 0.518
+              "n": 52,
+              "avg_net_pct": 8.817,
+              "win_rate": 0.538
             },
             "high volatility: yes": {
-              "n": 77,
-              "avg_net_pct": 3.052,
-              "win_rate": 0.455
+              "n": 37,
+              "avg_net_pct": 11.185,
+              "win_rate": 0.595
             },
             "high volatility: no": {
-              "n": 37,
-              "avg_net_pct": 10.053,
-              "win_rate": 0.649
+              "n": 15,
+              "avg_net_pct": 2.977,
+              "win_rate": 0.4
             }
           },
           "typical_stop_pct": 15.0,
           "typical_target_pct": null
         }
       },
-      "selected": null,
+      "selected": "trend_breakout[btc_filter=False,days=20]|168h|timed",
+      "config": {
+        "family": "trend_breakout",
+        "params": {
+          "days": 20,
+          "btc_filter": false
+        },
+        "hold": 168,
+        "profile": "timed"
+      },
+      "rule": "Price breaks above its highest point of the last 20 days while above its 20 day average.",
+      "train_stats": {
+        "n": 140,
+        "win_rate": 0.4357142857142857,
+        "avg_net_pct": 2.2264759257168416,
+        "median_net_pct": -1.779849019014318,
+        "avg_win_pct": 15.259090438180753,
+        "avg_loss_pct": -7.8366821155527635,
+        "profit_factor": 1.5034852098204223,
+        "t_stat": 1.7294248317690686,
+        "max_drawdown_pct_of_stake": 137.2293859115508,
+        "worst_losing_streak": 12,
+        "months_with_trades": 7,
+        "positive_month_share": 0.5714285714285714,
+        "monthly_net_pct": {
+          "2026-02": 35.02,
+          "2026-03": -101.0,
+          "2026-04": 32.23,
+          "2026-05": 113.67,
+          "2026-06": -35.09,
+          "2026-07": -29.75,
+          "2026-08": 296.61
+        },
+        "by_year": {
+          "2026": {
+            "n": 140,
+            "avg_net_pct": 2.226
+          }
+        },
+        "avg_net_pct_maker_entry": 2.5833763404200982,
+        "avg_hold_hours": 160.43571428571428,
+        "exit_mix": {
+          "target": 0.0,
+          "stop": 0.11428571428571428,
+          "time": 0.8857142857142857
+        },
+        "by_regime": {
+          "BTC above 50d avg: yes": {
+            "n": 98,
+            "avg_net_pct": 2.789,
+            "win_rate": 0.418
+          },
+          "BTC above 50d avg: no": {
+            "n": 40,
+            "avg_net_pct": 0.926,
+            "win_rate": 0.475
+          },
+          "high volatility: yes": {
+            "n": 2,
+            "avg_net_pct": -0.574,
+            "win_rate": 0.0
+          },
+          "high volatility: no": {
+            "n": 51,
+            "avg_net_pct": 4.253,
+            "win_rate": 0.569
+          }
+        },
+        "typical_stop_pct": 15.0,
+        "typical_target_pct": null
+      },
+      "test_stats": {
+        "n": 64,
+        "win_rate": 0.5,
+        "avg_net_pct": 6.498457311421026,
+        "median_net_pct": -0.3885504798082029,
+        "avg_win_pct": 21.874169655856864,
+        "avg_loss_pct": -8.877255033014816,
+        "profit_factor": 2.4640690815467257,
+        "t_stat": 1.4724041907643588,
+        "max_drawdown_pct_of_stake": 101.80431650313074,
+        "worst_losing_streak": 5,
+        "months_with_trades": 4,
+        "positive_month_share": 0.75,
+        "monthly_net_pct": {
+          "2026-09": 437.27,
+          "2026-10": 11.35,
+          "2026-11": 3.18,
+          "2026-12": -35.89
+        },
+        "by_year": {
+          "2026": {
+            "n": 64,
+            "avg_net_pct": 6.498
+          }
+        },
+        "avg_net_pct_maker_entry": 6.870272374353672,
+        "avg_hold_hours": 157.015625,
+        "exit_mix": {
+          "target": 0.0,
+          "stop": 0.109375,
+          "time": 0.890625
+        },
+        "by_regime": {
+          "BTC above 50d avg: yes": {
+            "n": 52,
+            "avg_net_pct": 8.817,
+            "win_rate": 0.538
+          },
+          "BTC above 50d avg: no": {
+            "n": 12,
+            "avg_net_pct": -3.549,
+            "win_rate": 0.333
+          },
+          "high volatility: yes": {
+            "n": 47,
+            "avg_net_pct": 8.109,
+            "win_rate": 0.532
+          },
+          "high volatility: no": {
+            "n": 17,
+            "avg_net_pct": 2.046,
+            "win_rate": 0.412
+          }
+        },
+        "typical_stop_pct": 15.0,
+        "typical_target_pct": null
+      },
+      "random_baseline": {
+        "trials": 400,
+        "random_mean_pct": -0.6247851318578714,
+        "random_p90_pct": 6.185985427986129,
+        "random_cut_pct": 18.868067782852048,
+        "p_value": 0.09
+      },
+      "walk_forward": [
+        {
+          "fold": 1,
+          "selected": "trend_breakout[btc_filter=False,days=20]|168h|timed",
+          "test_from": "2026-05-09",
+          "test_to": "2026-07-09",
+          "n": 26,
+          "avg_net_pct": -4.267,
+          "edge_vs_random_pct": -5.895,
+          "positive": false
+        },
+        {
+          "fold": 2,
+          "selected": "trend_breakout[btc_filter=False,days=20]|168h|timed",
+          "test_from": "2026-07-09",
+          "test_to": "2026-08-25",
+          "n": 40,
+          "avg_net_pct": 7.36,
+          "edge_vs_random_pct": 5.558,
+          "positive": true
+        }
+      ],
+      "coin_breakdown": {
+        "STRK-USD": {
+          "n": 6,
+          "avg_net_pct": 5.697
+        },
+        "AERO-USD": {
+          "n": 5,
+          "avg_net_pct": -2.924
+        },
+        "HYPE-USD": {
+          "n": 4,
+          "avg_net_pct": -6.455
+        },
+        "NEAR-USD": {
+          "n": 4,
+          "avg_net_pct": 11.158
+        },
+        "VVV-USD": {
+          "n": 4,
+          "avg_net_pct": 9.073
+        },
+        "ETH-USD": {
+          "n": 3,
+          "avg_net_pct": -2.201
+        },
+        "ZEC-USD": {
+          "n": 3,
+          "avg_net_pct": 5.714
+        },
+        "ALGO-USD": {
+          "n": 3,
+          "avg_net_pct": 3.8
+        },
+        "PEPE-USD": {
+          "n": 3,
+          "avg_net_pct": 2.806
+        },
+        "BTC-USD": {
+          "n": 2,
+          "avg_net_pct": -4.481
+        },
+        "SOL-USD": {
+          "n": 2,
+          "avg_net_pct": 2.641
+        },
+        "ADA-USD": {
+          "n": 2,
+          "avg_net_pct": -3.471
+        },
+        "LTC-USD": {
+          "n": 2,
+          "avg_net_pct": 2.982
+        },
+        "TAO-USD": {
+          "n": 2,
+          "avg_net_pct": -3.923
+        },
+        "LINK-USD": {
+          "n": 2,
+          "avg_net_pct": -5.688
+        },
+        "SUI-USD": {
+          "n": 2,
+          "avg_net_pct": 14.88
+        },
+        "XLM-USD": {
+          "n": 2,
+          "avg_net_pct": 5.006
+        },
+        "HBAR-USD": {
+          "n": 2,
+          "avg_net_pct": 1.438
+        },
+        "AAVE-USD": {
+          "n": 2,
+          "avg_net_pct": 8.372
+        },
+        "MON-USD": {
+          "n": 2,
+          "avg_net_pct": 4.889
+        },
+        "QNT-USD": {
+          "n": 2,
+          "avg_net_pct": 118.651
+        },
+        "ONDO-USD": {
+          "n": 2,
+          "avg_net_pct": 7.391
+        },
+        "XRP-USD": {
+          "n": 1,
+          "avg_net_pct": -1.036
+        },
+        "DOGE-USD": {
+          "n": 1,
+          "avg_net_pct": -5.235
+        },
+        "UNI-USD": {
+          "n": 1,
+          "avg_net_pct": 19.774
+        }
+      },
       "survived": false,
       "fail_reasons": [
-        "nothing was profitable after fees on the training data"
+        "didn't clearly beat random entries (6.50% vs 18.87% for the top 2.5% of random runs)",
+        "walk forward: only 1 of 2 unseen periods made money and beat random timing"
       ]
     },
     {
@@ -518,136 +636,391 @@
         },
         "rule": "The 2 day average crosses above the 10 day average.",
         "year_stats": {
-          "n": 456,
-          "win_rate": 0.42105263157894735,
-          "avg_net_pct": 1.2399141900631045,
-          "median_net_pct": -1.754794970472523,
-          "avg_win_pct": 12.623125651765701,
-          "avg_loss_pct": -7.0387850548115125,
-          "profit_factor": 1.304266993234929,
-          "t_stat": 1.8377625199168142,
-          "max_drawdown_pct_of_stake": 407.54846827530207,
-          "worst_losing_streak": 29,
+          "n": 476,
+          "win_rate": 0.4012605042016807,
+          "avg_net_pct": 0.6327098779100246,
+          "median_net_pct": -2.2097183306378665,
+          "avg_win_pct": 12.682684392815185,
+          "avg_loss_pct": -7.44288707769308,
+          "profit_factor": 1.1419793806908387,
+          "t_stat": 0.9703521828453088,
+          "max_drawdown_pct_of_stake": 532.9597667368605,
+          "worst_losing_streak": 24,
           "months_with_trades": 12,
-          "positive_month_share": 0.5833333333333334,
+          "positive_month_share": 0.5,
           "monthly_net_pct": {
-            "2025-12": 138.12,
-            "2026-01": -347.05,
-            "2026-02": 3.96,
-            "2026-03": 32.07,
-            "2026-04": 4.69,
-            "2026-05": 199.44,
-            "2026-06": -18.9,
-            "2026-07": -88.25,
-            "2026-08": 446.31,
-            "2026-09": 551.29,
-            "2026-10": -242.39,
-            "2026-11": -113.89
+            "2026-01": -329.01,
+            "2026-02": 28.48,
+            "2026-03": 63.66,
+            "2026-04": -14.79,
+            "2026-05": 164.86,
+            "2026-06": -31.44,
+            "2026-07": -66.75,
+            "2026-08": 364.0,
+            "2026-09": 533.13,
+            "2026-10": -225.36,
+            "2026-11": -245.47,
+            "2026-12": 59.86
           },
           "by_year": {
-            "2025": {
-              "n": 23,
-              "avg_net_pct": 6.005
-            },
             "2026": {
-              "n": 433,
-              "avg_net_pct": 0.987
+              "n": 476,
+              "avg_net_pct": 0.633
             }
           },
-          "avg_net_pct_maker_entry": 1.5933702495795394,
-          "avg_hold_hours": 161.1732456140351,
+          "avg_net_pct_maker_entry": 0.9840460221221848,
+          "avg_hold_hours": 159.7983193277311,
           "exit_mix": {
             "target": 0.0,
-            "stop": 0.11403508771929824,
-            "time": 0.8859649122807017
+            "stop": 0.12394957983193278,
+            "time": 0.8760504201680672
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 218,
-              "avg_net_pct": 3.386,
-              "win_rate": 0.454
+              "n": 221,
+              "avg_net_pct": 3.236,
+              "win_rate": 0.471
             },
             "BTC above 50d avg: no": {
-              "n": 190,
-              "avg_net_pct": -0.308,
-              "win_rate": 0.384
+              "n": 206,
+              "avg_net_pct": -0.383,
+              "win_rate": 0.408
             },
             "high volatility: yes": {
-              "n": 100,
-              "avg_net_pct": 5.605,
-              "win_rate": 0.57
+              "n": 124,
+              "avg_net_pct": 3.632,
+              "win_rate": 0.532
             },
             "high volatility: no": {
-              "n": 168,
-              "avg_net_pct": 1.05,
-              "win_rate": 0.399
+              "n": 159,
+              "avg_net_pct": -0.467,
+              "win_rate": 0.352
             }
           },
           "typical_stop_pct": 15.0,
           "typical_target_pct": null
         },
         "recent_stats": {
-          "n": 141,
-          "win_rate": 0.46808510638297873,
-          "avg_net_pct": 4.563665682887639,
-          "median_net_pct": -0.7518520602982526,
-          "avg_win_pct": 17.838552592141745,
-          "avg_loss_pct": -7.118234797255973,
-          "profit_factor": 2.2053116718116925,
-          "t_stat": 3.1104467248594756,
-          "max_drawdown_pct_of_stake": 369.0786480329273,
-          "worst_losing_streak": 17,
+          "n": 150,
+          "win_rate": 0.41333333333333333,
+          "avg_net_pct": 0.8277181993010222,
+          "median_net_pct": -3.2643629326802257,
+          "avg_win_pct": 14.933331224278785,
+          "avg_loss_pct": -9.110327341024222,
+          "profit_factor": 1.154866366646326,
+          "t_stat": 0.6328522576848896,
+          "max_drawdown_pct_of_stake": 532.9597667368607,
+          "worst_losing_streak": 16,
           "months_with_trades": 4,
           "positive_month_share": 0.5,
           "monthly_net_pct": {
-            "2026-08": 448.47,
-            "2026-09": 551.29,
-            "2026-10": -242.39,
-            "2026-11": -113.89
+            "2026-09": 535.13,
+            "2026-10": -225.36,
+            "2026-11": -245.47,
+            "2026-12": 59.86
           },
           "by_year": {
             "2026": {
-              "n": 141,
-              "avg_net_pct": 4.564
+              "n": 150,
+              "avg_net_pct": 0.828
             }
           },
-          "avg_net_pct_maker_entry": 4.928725862329148,
-          "avg_hold_hours": 163.60283687943263,
+          "avg_net_pct_maker_entry": 1.1797351705704073,
+          "avg_hold_hours": 156.92,
           "exit_mix": {
             "target": 0.0,
-            "stop": 0.09219858156028368,
-            "time": 0.9078014184397163
+            "stop": 0.15333333333333332,
+            "time": 0.8466666666666667
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 116,
-              "avg_net_pct": 5.53,
-              "win_rate": 0.5
+              "n": 77,
+              "avg_net_pct": 4.406,
+              "win_rate": 0.494
             },
             "BTC above 50d avg: no": {
-              "n": 25,
-              "avg_net_pct": 0.081,
-              "win_rate": 0.32
+              "n": 73,
+              "avg_net_pct": -2.947,
+              "win_rate": 0.329
             },
             "high volatility: yes": {
-              "n": 57,
-              "avg_net_pct": 8.852,
-              "win_rate": 0.596
+              "n": 104,
+              "avg_net_pct": 4.239,
+              "win_rate": 0.538
             },
             "high volatility: no": {
-              "n": 84,
-              "avg_net_pct": 1.654,
-              "win_rate": 0.381
+              "n": 46,
+              "avg_net_pct": -6.885,
+              "win_rate": 0.13
             }
           },
           "typical_stop_pct": 15.0,
           "typical_target_pct": null
         }
       },
-      "selected": null,
+      "selected": "ma_cross[fast=48,slow=240]|168h|timed",
+      "config": {
+        "family": "ma_cross",
+        "params": {
+          "fast": 48,
+          "slow": 240
+        },
+        "hold": 168,
+        "profile": "timed"
+      },
+      "rule": "The 2 day average crosses above the 10 day average.",
+      "train_stats": {
+        "n": 324,
+        "win_rate": 0.39814814814814814,
+        "avg_net_pct": 0.5524984148602782,
+        "median_net_pct": -1.9694154882090753,
+        "avg_win_pct": 11.600978163739653,
+        "avg_loss_pct": -6.756495880552231,
+        "profit_factor": 1.135868856054768,
+        "t_stat": 0.7429088312664867,
+        "max_drawdown_pct_of_stake": 349.7164999518649,
+        "worst_losing_streak": 24,
+        "months_with_trades": 8,
+        "positive_month_share": 0.5,
+        "monthly_net_pct": {
+          "2026-01": -329.01,
+          "2026-02": 28.48,
+          "2026-03": 63.66,
+          "2026-04": -14.79,
+          "2026-05": 164.86,
+          "2026-06": -31.44,
+          "2026-07": -66.75,
+          "2026-08": 364.0
+        },
+        "by_year": {
+          "2026": {
+            "n": 324,
+            "avg_net_pct": 0.552
+          }
+        },
+        "avg_net_pct_maker_entry": 0.903554519051816,
+        "avg_hold_hours": 161.07407407407408,
+        "exit_mix": {
+          "target": 0.0,
+          "stop": 0.1111111111111111,
+          "time": 0.8888888888888888
+        },
+        "by_regime": {
+          "BTC above 50d avg: yes": {
+            "n": 142,
+            "avg_net_pct": 2.661,
+            "win_rate": 0.465
+          },
+          "BTC above 50d avg: no": {
+            "n": 133,
+            "avg_net_pct": 1.025,
+            "win_rate": 0.451
+          },
+          "high volatility: yes": {
+            "n": 18,
+            "avg_net_pct": 0.636,
+            "win_rate": 0.556
+          },
+          "high volatility: no": {
+            "n": 113,
+            "avg_net_pct": 2.146,
+            "win_rate": 0.442
+          }
+        },
+        "typical_stop_pct": 15.0,
+        "typical_target_pct": null
+      },
+      "test_stats": {
+        "n": 150,
+        "win_rate": 0.41333333333333333,
+        "avg_net_pct": 0.8277181993010222,
+        "median_net_pct": -3.2643629326802257,
+        "avg_win_pct": 14.933331224278785,
+        "avg_loss_pct": -9.110327341024222,
+        "profit_factor": 1.154866366646326,
+        "t_stat": 0.6328522576848896,
+        "max_drawdown_pct_of_stake": 532.9597667368607,
+        "worst_losing_streak": 16,
+        "months_with_trades": 4,
+        "positive_month_share": 0.5,
+        "monthly_net_pct": {
+          "2026-09": 535.13,
+          "2026-10": -225.36,
+          "2026-11": -245.47,
+          "2026-12": 59.86
+        },
+        "by_year": {
+          "2026": {
+            "n": 150,
+            "avg_net_pct": 0.828
+          }
+        },
+        "avg_net_pct_maker_entry": 1.1797351705704073,
+        "avg_hold_hours": 156.92,
+        "exit_mix": {
+          "target": 0.0,
+          "stop": 0.15333333333333332,
+          "time": 0.8466666666666667
+        },
+        "by_regime": {
+          "BTC above 50d avg: yes": {
+            "n": 77,
+            "avg_net_pct": 4.406,
+            "win_rate": 0.494
+          },
+          "BTC above 50d avg: no": {
+            "n": 73,
+            "avg_net_pct": -2.947,
+            "win_rate": 0.329
+          },
+          "high volatility: yes": {
+            "n": 104,
+            "avg_net_pct": 4.239,
+            "win_rate": 0.538
+          },
+          "high volatility: no": {
+            "n": 46,
+            "avg_net_pct": -6.885,
+            "win_rate": 0.13
+          }
+        },
+        "typical_stop_pct": 15.0,
+        "typical_target_pct": null
+      },
+      "random_baseline": {
+        "trials": 400,
+        "random_mean_pct": -1.7213605612260592,
+        "random_p90_pct": 1.0645687176175134,
+        "random_cut_pct": 2.972712302658045,
+        "p_value": 0.13
+      },
+      "walk_forward": [
+        {
+          "fold": 1,
+          "selected": null,
+          "n": 0,
+          "avg_net_pct": null,
+          "positive": false
+        },
+        {
+          "fold": 2,
+          "selected": "ma_cross[fast=48,slow=240]|168h|tight",
+          "test_from": "2026-07-09",
+          "test_to": "2026-08-25",
+          "n": 76,
+          "avg_net_pct": 0.8,
+          "edge_vs_random_pct": 0.577,
+          "positive": true
+        }
+      ],
+      "coin_breakdown": {
+        "XRP-USD": {
+          "n": 8,
+          "avg_net_pct": -6.835
+        },
+        "VVV-USD": {
+          "n": 8,
+          "avg_net_pct": 7.503
+        },
+        "QNT-USD": {
+          "n": 8,
+          "avg_net_pct": 4.154
+        },
+        "PEPE-USD": {
+          "n": 8,
+          "avg_net_pct": 0.943
+        },
+        "BTC-USD": {
+          "n": 7,
+          "avg_net_pct": -4.537
+        },
+        "ETH-USD": {
+          "n": 7,
+          "avg_net_pct": -7.023
+        },
+        "DOGE-USD": {
+          "n": 7,
+          "avg_net_pct": -2.939
+        },
+        "ALGO-USD": {
+          "n": 7,
+          "avg_net_pct": 6.584
+        },
+        "SOL-USD": {
+          "n": 6,
+          "avg_net_pct": -4.077
+        },
+        "NEAR-USD": {
+          "n": 6,
+          "avg_net_pct": 8.458
+        },
+        "LTC-USD": {
+          "n": 6,
+          "avg_net_pct": -1.625
+        },
+        "STRK-USD": {
+          "n": 6,
+          "avg_net_pct": 16.403
+        },
+        "LINK-USD": {
+          "n": 6,
+          "avg_net_pct": -0.881
+        },
+        "SUI-USD": {
+          "n": 6,
+          "avg_net_pct": -1.653
+        },
+        "AAVE-USD": {
+          "n": 6,
+          "avg_net_pct": -4.061
+        },
+        "ONDO-USD": {
+          "n": 6,
+          "avg_net_pct": -1.453
+        },
+        "ZEC-USD": {
+          "n": 5,
+          "avg_net_pct": 4.689
+        },
+        "HYPE-USD": {
+          "n": 5,
+          "avg_net_pct": -0.902
+        },
+        "ADA-USD": {
+          "n": 5,
+          "avg_net_pct": -1.971
+        },
+        "UNI-USD": {
+          "n": 5,
+          "avg_net_pct": 4.555
+        },
+        "AERO-USD": {
+          "n": 5,
+          "avg_net_pct": 9.822
+        },
+        "MON-USD": {
+          "n": 5,
+          "avg_net_pct": -5.073
+        },
+        "TAO-USD": {
+          "n": 4,
+          "avg_net_pct": 6.464
+        },
+        "XLM-USD": {
+          "n": 4,
+          "avg_net_pct": -2.331
+        },
+        "HBAR-USD": {
+          "n": 4,
+          "avg_net_pct": -1.339
+        }
+      },
       "survived": false,
       "fail_reasons": [
-        "nothing was profitable after fees on the training data"
+        "profit factor 1.15 below 1.2",
+        "didn't clearly beat random entries (0.83% vs 2.97% for the top 2.5% of random runs)",
+        "only 50% of test months were positive",
+        "walk forward: only 1 of 2 unseen periods made money and beat random timing"
       ]
     },
     {
@@ -666,110 +1039,109 @@
         },
         "rule": "Once a day, buy a coin that's in the top 3 for 7 day gains, up on the week, while BTC is above its 50 day average.",
         "year_stats": {
-          "n": 143,
-          "win_rate": 0.46853146853146854,
-          "avg_net_pct": 2.178708772318765,
-          "median_net_pct": -0.6196816567183183,
-          "avg_win_pct": 14.535588851241096,
-          "avg_loss_pct": -8.714856560415392,
-          "profit_factor": 1.4703935779117965,
-          "t_stat": 1.7999527245261662,
-          "max_drawdown_pct_of_stake": 188.37098199082783,
-          "worst_losing_streak": 10,
+          "n": 136,
+          "win_rate": 0.47794117647058826,
+          "avg_net_pct": 2.75384749822628,
+          "median_net_pct": -0.3604636771537828,
+          "avg_win_pct": 15.278169268593919,
+          "avg_loss_pct": -8.712080883096203,
+          "profit_factor": 1.605478250298971,
+          "t_stat": 2.1052680427242367,
+          "max_drawdown_pct_of_stake": 102.56846299685654,
+          "worst_losing_streak": 7,
           "months_with_trades": 7,
           "positive_month_share": 0.5714285714285714,
           "monthly_net_pct": {
-            "2026-03": -64.39,
-            "2026-04": 76.2,
-            "2026-05": 54.31,
-            "2026-07": -30.85,
-            "2026-08": 164.19,
-            "2026-09": 259.16,
-            "2026-10": -147.06
+            "2026-03": -53.88,
+            "2026-04": 39.89,
+            "2026-05": 59.56,
+            "2026-07": -41.24,
+            "2026-08": 153.75,
+            "2026-09": 223.66,
+            "2026-10": -7.22
           },
           "by_year": {
             "2026": {
-              "n": 143,
-              "avg_net_pct": 2.179
+              "n": 136,
+              "avg_net_pct": 2.754
             }
           },
-          "avg_net_pct_maker_entry": 2.5354424189054194,
-          "avg_hold_hours": 132.08391608391608,
+          "avg_net_pct_maker_entry": 3.1125891104395427,
+          "avg_hold_hours": 131.78676470588235,
           "exit_mix": {
-            "target": 0.18181818181818182,
-            "stop": 0.23076923076923078,
-            "time": 0.5874125874125874
+            "target": 0.18382352941176472,
+            "stop": 0.22794117647058823,
+            "time": 0.5882352941176471
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 143,
-              "avg_net_pct": 2.179,
-              "win_rate": 0.469
+              "n": 136,
+              "avg_net_pct": 2.754,
+              "win_rate": 0.478
             },
             "high volatility: yes": {
-              "n": 39,
-              "avg_net_pct": 7.119,
-              "win_rate": 0.513
+              "n": 28,
+              "avg_net_pct": 9.824,
+              "win_rate": 0.571
             },
             "high volatility: no": {
-              "n": 70,
-              "avg_net_pct": 0.316,
-              "win_rate": 0.443
+              "n": 54,
+              "avg_net_pct": 0.998,
+              "win_rate": 0.426
             }
           },
-          "typical_stop_pct": 14.56778561249309,
-          "typical_target_pct": 29.13557122498618
+          "typical_stop_pct": 14.74250627222532,
+          "typical_target_pct": 29.48501254445064
         },
         "recent_stats": {
-          "n": 71,
-          "win_rate": 0.4647887323943662,
-          "avg_net_pct": 3.6586924859077836,
-          "median_net_pct": -0.6196816567183183,
-          "avg_win_pct": 17.61473827023791,
-          "avg_loss_pct": -8.461031484694695,
-          "profit_factor": 1.8079367247528613,
-          "t_stat": 1.930078737675677,
-          "max_drawdown_pct_of_stake": 188.37098199082774,
-          "worst_losing_streak": 10,
-          "months_with_trades": 3,
-          "positive_month_share": 0.6666666666666666,
+          "n": 43,
+          "win_rate": 0.5348837209302325,
+          "avg_net_pct": 5.035860484180279,
+          "median_net_pct": 2.6165896189130233,
+          "avg_win_pct": 19.306004430065524,
+          "avg_loss_pct": -11.374805053587759,
+          "profit_factor": 1.951849283568389,
+          "t_stat": 1.700975624941315,
+          "max_drawdown_pct_of_stake": 71.83867396055486,
+          "worst_losing_streak": 5,
+          "months_with_trades": 2,
+          "positive_month_share": 0.5,
           "monthly_net_pct": {
-            "2026-08": 147.67,
-            "2026-09": 259.16,
-            "2026-10": -147.06
+            "2026-09": 223.77,
+            "2026-10": -7.22
           },
           "by_year": {
             "2026": {
-              "n": 71,
-              "avg_net_pct": 3.659
+              "n": 43,
+              "avg_net_pct": 5.036
             }
           },
-          "avg_net_pct_maker_entry": 4.020593157928417,
-          "avg_hold_hours": 126.05633802816901,
+          "avg_net_pct_maker_entry": 5.402569224025302,
+          "avg_hold_hours": 123.48837209302326,
           "exit_mix": {
-            "target": 0.2112676056338028,
-            "stop": 0.2112676056338028,
-            "time": 0.5774647887323944
+            "target": 0.16279069767441862,
+            "stop": 0.2558139534883721,
+            "time": 0.5813953488372093
           },
           "by_regime": {
             "BTC above 50d avg: yes": {
-              "n": 71,
-              "avg_net_pct": 3.659,
-              "win_rate": 0.465
+              "n": 43,
+              "avg_net_pct": 5.036,
+              "win_rate": 0.535
             },
             "high volatility: yes": {
-              "n": 39,
-              "avg_net_pct": 7.119,
-              "win_rate": 0.513
+              "n": 21,
+              "avg_net_pct": 10.74,
+              "win_rate": 0.667
             },
             "high volatility: no": {
-              "n": 32,
-              "avg_net_pct": -0.558,
-              "win_rate": 0.406
+              "n": 22,
+              "avg_net_pct": -0.409,
+              "win_rate": 0.409
             }
           },
           "typical_stop_pct": 15.0,
-          "typical_target_pct": 32.39321157719792
+          "typical_target_pct": 36.228432280212004
         }
       },
       "selected": "momentum_leader[top=3]|168h|tight",
@@ -783,214 +1155,203 @@
       },
       "rule": "Once a day, buy a coin that's in the top 3 for 7 day gains, up on the week, while BTC is above its 50 day average.",
       "train_stats": {
-        "n": 83,
-        "win_rate": 0.5542168674698795,
-        "avg_net_pct": 1.0306843239973449,
-        "median_net_pct": 2.8625573950506356,
-        "avg_win_pct": 9.582968796220047,
-        "avg_loss_pct": -9.601885560387638,
-        "profit_factor": 1.2407939181510543,
-        "t_stat": 0.8643565347581929,
-        "max_drawdown_pct_of_stake": 82.10796784935592,
-        "worst_losing_streak": 4,
-        "months_with_trades": 4,
-        "positive_month_share": 0.5,
+        "n": 110,
+        "win_rate": 0.5363636363636364,
+        "avg_net_pct": 1.0189566663771061,
+        "median_net_pct": 1.1358218972609468,
+        "avg_win_pct": 9.311021086225473,
+        "avg_loss_pct": -8.573823740898455,
+        "profit_factor": 1.2563324998267074,
+        "t_stat": 1.0369900550115867,
+        "max_drawdown_pct_of_stake": 96.60933181981403,
+        "worst_losing_streak": 7,
+        "months_with_trades": 5,
+        "positive_month_share": 0.6,
         "monthly_net_pct": {
-          "2026-03": -68.57,
-          "2026-04": 78.92,
-          "2026-05": 76.83,
-          "2026-07": -1.64
+          "2026-03": -58.06,
+          "2026-04": 32.75,
+          "2026-05": 80.16,
+          "2026-07": -25.37,
+          "2026-08": 82.6
         },
         "by_year": {
           "2026": {
-            "n": 83,
-            "avg_net_pct": 1.031
+            "n": 110,
+            "avg_net_pct": 1.019
           }
         },
-        "avg_net_pct_maker_entry": 1.383409905178388,
-        "avg_hold_hours": 107.21686746987952,
+        "avg_net_pct_maker_entry": 1.3716413031175783,
+        "avg_hold_hours": 102.77272727272727,
         "exit_mix": {
-          "target": 0.40963855421686746,
-          "stop": 0.2289156626506024,
-          "time": 0.3614457831325301
+          "target": 0.41818181818181815,
+          "stop": 0.2,
+          "time": 0.38181818181818183
         },
         "by_regime": {
           "BTC above 50d avg: yes": {
-            "n": 83,
-            "avg_net_pct": 1.031,
-            "win_rate": 0.554
-          },
-          "high volatility: no": {
-            "n": 44,
-            "avg_net_pct": 1.709,
-            "win_rate": 0.591
-          }
-        },
-        "typical_stop_pct": 14.412316127942113,
-        "typical_target_pct": 14.412316127942113
-      },
-      "test_stats": {
-        "n": 87,
-        "win_rate": 0.5172413793103449,
-        "avg_net_pct": 2.444522558745696,
-        "median_net_pct": 2.9591818888267563,
-        "avg_win_pct": 13.335208977845813,
-        "avg_loss_pct": -9.224070033147289,
-        "profit_factor": 1.5489609091746859,
-        "t_stat": 1.7755642486324452,
-        "max_drawdown_pct_of_stake": 171.85952597956927,
-        "worst_losing_streak": 9,
-        "months_with_trades": 3,
-        "positive_month_share": 0.6666666666666666,
-        "monthly_net_pct": {
-          "2026-08": 111.96,
-          "2026-09": 225.73,
-          "2026-10": -125.02
-        },
-        "by_year": {
-          "2026": {
-            "n": 87,
-            "avg_net_pct": 2.445
-          }
-        },
-        "avg_net_pct_maker_entry": 2.802184233514389,
-        "avg_hold_hours": 94.4367816091954,
-        "exit_mix": {
-          "target": 0.45977011494252873,
-          "stop": 0.19540229885057472,
-          "time": 0.3448275862068966
-        },
-        "by_regime": {
-          "BTC above 50d avg: yes": {
-            "n": 87,
-            "avg_net_pct": 2.445,
-            "win_rate": 0.517
+            "n": 110,
+            "avg_net_pct": 1.019,
+            "win_rate": 0.536
           },
           "high volatility: yes": {
-            "n": 49,
-            "avg_net_pct": 4.938,
-            "win_rate": 0.571
+            "n": 2,
+            "avg_net_pct": 1.525,
+            "win_rate": 0.5
           },
           "high volatility: no": {
-            "n": 38,
-            "avg_net_pct": -0.771,
-            "win_rate": 0.447
+            "n": 36,
+            "avg_net_pct": 1.505,
+            "win_rate": 0.528
+          }
+        },
+        "typical_stop_pct": 12.973356567462059,
+        "typical_target_pct": 12.973356567462059
+      },
+      "test_stats": {
+        "n": 57,
+        "win_rate": 0.543859649122807,
+        "avg_net_pct": 3.0964656888457864,
+        "median_net_pct": 6.129721576389535,
+        "avg_win_pct": 15.0884826155227,
+        "avg_loss_pct": -11.201708339115143,
+        "profit_factor": 1.606015202602543,
+        "t_stat": 1.6184399582235591,
+        "max_drawdown_pct_of_stake": 83.71206480068294,
+        "worst_losing_streak": 6,
+        "months_with_trades": 2,
+        "positive_month_share": 0.5,
+        "monthly_net_pct": {
+          "2026-09": 201.59,
+          "2026-10": -25.1
+        },
+        "by_year": {
+          "2026": {
+            "n": 57,
+            "avg_net_pct": 3.096
+          }
+        },
+        "avg_net_pct_maker_entry": 3.456403474293132,
+        "avg_hold_hours": 95.28070175438596,
+        "exit_mix": {
+          "target": 0.49122807017543857,
+          "stop": 0.21052631578947367,
+          "time": 0.2982456140350877
+        },
+        "by_regime": {
+          "BTC above 50d avg: yes": {
+            "n": 57,
+            "avg_net_pct": 3.096,
+            "win_rate": 0.544
+          },
+          "high volatility: yes": {
+            "n": 31,
+            "avg_net_pct": 5.729,
+            "win_rate": 0.645
+          },
+          "high volatility: no": {
+            "n": 26,
+            "avg_net_pct": -0.042,
+            "win_rate": 0.423
           }
         },
         "typical_stop_pct": 15.0,
-        "typical_target_pct": 16.19660578859896
+        "typical_target_pct": 18.065406861570615
       },
       "random_baseline": {
         "trials": 400,
-        "random_mean_pct": -1.3445693999869115,
-        "random_p90_pct": 2.707577260765171,
-        "random_cut_pct": 7.53976083919701,
-        "p_value": 0.1175
+        "random_mean_pct": -1.2839636265719852,
+        "random_p90_pct": 4.539352003530206,
+        "random_cut_pct": 9.909904026428014,
+        "p_value": 0.185
       },
       "walk_forward": [
         {
           "fold": 1,
-          "selected": null,
-          "n": 0,
-          "avg_net_pct": null,
+          "selected": "momentum_leader[top=5]|168h|timed",
+          "test_from": "2026-05-09",
+          "test_to": "2026-07-09",
+          "n": 18,
+          "avg_net_pct": -1.76,
+          "edge_vs_random_pct": -2.073,
           "positive": false
         },
         {
           "fold": 2,
           "selected": "momentum_leader[top=3]|168h|timed",
-          "test_from": "2026-06-10",
-          "test_to": "2026-07-25",
-          "n": 10,
-          "avg_net_pct": -1.047,
-          "edge_vs_random_pct": -2.095,
+          "test_from": "2026-07-09",
+          "test_to": "2026-08-25",
+          "n": 31,
+          "avg_net_pct": 0.697,
+          "edge_vs_random_pct": -2.516,
           "positive": false
         }
       ],
       "coin_breakdown": {
-        "UNI-USD": {
-          "n": 10,
-          "avg_net_pct": 6.551
-        },
-        "ZEC-USD": {
-          "n": 9,
-          "avg_net_pct": 6.279
-        },
         "NEAR-USD": {
           "n": 9,
-          "avg_net_pct": 4.329
+          "avg_net_pct": 8.668
         },
-        "ENA-USD": {
-          "n": 8,
-          "avg_net_pct": 3.661
+        "STRK-USD": {
+          "n": 9,
+          "avg_net_pct": -1.865
         },
-        "VVV-USD": {
+        "UNI-USD": {
           "n": 7,
-          "avg_net_pct": 3.624
+          "avg_net_pct": 5.671
         },
         "QNT-USD": {
           "n": 7,
-          "avg_net_pct": 5.463
+          "avg_net_pct": 5.371
         },
-        "HYPE-USD": {
-          "n": 5,
-          "avg_net_pct": 2.618
+        "ZEC-USD": {
+          "n": 6,
+          "avg_net_pct": 7.573
+        },
+        "VVV-USD": {
+          "n": 4,
+          "avg_net_pct": 5.779
         },
         "AERO-USD": {
-          "n": 5,
-          "avg_net_pct": 2.842
-        },
-        "LIGHTER-USD": {
-          "n": 5,
-          "avg_net_pct": 0.595
-        },
-        "ADA-USD": {
-          "n": 3,
-          "avg_net_pct": -9.681
-        },
-        "LINK-USD": {
-          "n": 3,
-          "avg_net_pct": 6.462
-        },
-        "AVAX-USD": {
-          "n": 3,
-          "avg_net_pct": -2.04
-        },
-        "PEPE-USD": {
-          "n": 3,
-          "avg_net_pct": 3.314
-        },
-        "SOL-USD": {
-          "n": 2,
-          "avg_net_pct": -1.724
-        },
-        "HBAR-USD": {
-          "n": 2,
-          "avg_net_pct": -13.537
-        },
-        "AAVE-USD": {
-          "n": 2,
-          "avg_net_pct": -10.126
-        },
-        "XRP-USD": {
-          "n": 1,
-          "avg_net_pct": 10.585
+          "n": 4,
+          "avg_net_pct": -2.431
         },
         "SUI-USD": {
-          "n": 1,
-          "avg_net_pct": -5.187
+          "n": 2,
+          "avg_net_pct": 4.714
         },
-        "TAO-USD": {
+        "ALGO-USD": {
+          "n": 2,
+          "avg_net_pct": 0.598
+        },
+        "PEPE-USD": {
+          "n": 2,
+          "avg_net_pct": 11.587
+        },
+        "ADA-USD": {
           "n": 1,
-          "avg_net_pct": -4.252
+          "avg_net_pct": -12.483
+        },
+        "HBAR-USD": {
+          "n": 1,
+          "avg_net_pct": -16.014
+        },
+        "AAVE-USD": {
+          "n": 1,
+          "avg_net_pct": -4.238
+        },
+        "MON-USD": {
+          "n": 1,
+          "avg_net_pct": -16.014
         },
         "ONDO-USD": {
           "n": 1,
-          "avg_net_pct": -16.014
+          "avg_net_pct": -5.903
         }
       },
       "survived": false,
       "fail_reasons": [
-        "didn't clearly beat random entries (2.44% vs 7.54% for the top 2.5% of random runs)",
+        "didn't clearly beat random entries (3.10% vs 9.91% for the top 2.5% of random runs)",
+        "only 50% of test months were positive",
         "walk forward: only 0 of 2 unseen periods made money and beat random timing"
       ]
     }
